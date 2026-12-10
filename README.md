@@ -1,46 +1,46 @@
 # 热搜数据
 
-更新时间：2026-12-09 15:50:08
+更新时间：2026-12-10 15:50:09
 
 ```jsonl
-{"source": "weibo", "rank": 1, "title": "顺丰被曝明知骗局仍配合发货", "hot_value": 1186401, "duration": 8220, "top_rank_today": 1, "fetched_at": "2026-12-09T15:50:04"}
-{"source": "weibo", "rank": 2, "title": "国防部回应解放军2027年攻台", "hot_value": 862616, "duration": 16080, "top_rank_today": 1, "fetched_at": "2026-12-09T15:50:04"}
-{"source": "weibo", "rank": 3, "title": "中国航展观众齐唱歌唱祖国", "hot_value": 703658, "duration": 960, "top_rank_today": 3, "fetched_at": "2026-12-09T15:50:04"}
-{"source": "weibo", "rank": 4, "title": "字节内部全员信", "hot_value": 392532, "duration": 1500, "top_rank_today": 4, "fetched_at": "2026-12-09T15:50:04"}
-{"source": "weibo", "rank": 5, "title": "苏醒回应被后会友期换掉", "hot_value": 389349, "duration": 8640, "top_rank_today": 4, "fetched_at": "2026-12-09T15:50:04"}
-{"source": "weibo", "rank": 6, "title": "流浪地球3新角色", "hot_value": 385362, "duration": 2340, "top_rank_today": 6, "fetched_at": "2026-12-09T15:50:04"}
-{"source": "weibo", "rank": 7, "title": "大众理想小米三足鼎立", "hot_value": 378975, "duration": 11700, "top_rank_today": 5, "fetched_at": "2026-12-09T15:50:04"}
-{"source": "weibo", "rank": 8, "title": "王子璇当了6天领队留下1100块钱", "hot_value": 376807, "duration": 7320, "top_rank_today": 6, "fetched_at": "2026-12-09T15:50:04"}
-{"source": "weibo", "rank": 9, "title": "为什么能力越强的人越会使用AI", "hot_value": 372719, "duration": 4200, "top_rank_today": 7, "fetched_at": "2026-12-09T15:50:04"}
-{"source": "weibo", "rank": 10, "title": "农村自建房已经进化到这种程度了吗", "hot_value": 364699, "duration": 13560, "top_rank_today": 7, "fetched_at": "2026-12-09T15:50:04"}
-{"source": "douyin", "rank": 1, "title": "WTT香港总决赛今日开赛", "hot_value": 11342518, "duration": 24120, "top_rank_today": 1, "fetched_at": "2026-12-09T15:50:05"}
-{"source": "douyin", "rank": 2, "title": "第十六届中国航展", "hot_value": 11103294, "duration": 57000, "top_rank_today": 2, "fetched_at": "2026-12-09T15:50:05"}
-{"source": "douyin", "rank": 3, "title": "明年经济工作为何锚定“稳”字", "hot_value": 11012057, "duration": 360, "top_rank_today": 3, "fetched_at": "2026-12-09T15:50:05"}
-{"source": "douyin", "rank": 4, "title": "拜仁3:5不敌布拉格斯拉维亚", "hot_value": 10879985, "duration": 28080, "top_rank_today": 1, "fetched_at": "2026-12-09T15:50:05"}
-{"source": "douyin", "rank": 5, "title": "美国歌手：梁杰财是“非法劳工”", "hot_value": 10307616, "duration": 2100, "top_rank_today": 5, "fetched_at": "2026-12-09T15:50:05"}
-{"source": "douyin", "rank": 6, "title": "苹果糖成新晋热门甜品", "hot_value": 10283987, "duration": 57000, "top_rank_today": 4, "fetched_at": "2026-12-09T15:50:05"}
-{"source": "douyin", "rank": 7, "title": "马刺战胜灰熊晋级决赛", "hot_value": 9182539, "duration": 3900, "top_rank_today": 4, "fetched_at": "2026-12-09T15:50:05"}
-{"source": "douyin", "rank": 8, "title": "林诗栋1:4不敌户上隼辅无缘8强", "hot_value": 9128104, "duration": 5280, "top_rank_today": 1, "fetched_at": "2026-12-09T15:50:05"}
-{"source": "douyin", "rank": 9, "title": "这是我的跨年穿搭", "hot_value": 9124553, "duration": 1440, "top_rank_today": 9, "fetched_at": "2026-12-09T15:50:05"}
-{"source": "douyin", "rank": 10, "title": "单县鸡汤羊油饼烟火气十足", "hot_value": 9099454, "duration": 57000, "top_rank_today": 6, "fetched_at": "2026-12-09T15:50:05"}
-{"source": "toutiao", "rank": 1, "title": "美众院议员集体为遇害中国厨师默哀", "hot_value": 49996355, "duration": 3900, "top_rank_today": 1, "fetched_at": "2026-12-09T15:50:07"}
-{"source": "toutiao", "rank": 2, "title": "黑龙江漠河-40℃冻冒烟了", "hot_value": 45238573, "duration": 11160, "top_rank_today": 1, "fetched_at": "2026-12-09T15:50:07"}
-{"source": "toutiao", "rank": 3, "title": "2026中国经济微镜头", "hot_value": 40933553, "duration": 720, "top_rank_today": 3, "fetched_at": "2026-12-09T15:50:07"}
-{"source": "toutiao", "rank": 4, "title": "WTT总决赛林诗栋1-4不敌户上隼辅", "hot_value": 37038210, "duration": 6420, "top_rank_today": 2, "fetched_at": "2026-12-09T15:50:07"}
-{"source": "toutiao", "rank": 5, "title": "列车员让被霸座的持票乘客换座", "hot_value": 30324322, "duration": 1980, "top_rank_today": 2, "fetched_at": "2026-12-09T15:50:07"}
-{"source": "toutiao", "rank": 6, "title": "医生：35岁以后建议每年1次颈动脉超声", "hot_value": 27438581, "duration": 1200, "top_rank_today": 6, "fetched_at": "2026-12-09T15:50:07"}
-{"source": "toutiao", "rank": 7, "title": "泽连斯基：冲突结束后不愿继续当总统", "hot_value": 24827455, "duration": 3600, "top_rank_today": 4, "fetched_at": "2026-12-09T15:50:07"}
-{"source": "toutiao", "rank": 8, "title": "大风天吊装玻璃砸破业主弧形窗", "hot_value": 22464810, "duration": 4560, "top_rank_today": 5, "fetched_at": "2026-12-09T15:50:07"}
-{"source": "toutiao", "rank": 9, "title": "流浪地球3发布首支片段", "hot_value": 20327001, "duration": 11280, "top_rank_today": 6, "fetched_at": "2026-12-09T15:50:07"}
-{"source": "toutiao", "rank": 10, "title": "小米汽车挖走特斯拉一员猛将", "hot_value": 16642340, "duration": 4080, "top_rank_today": 5, "fetched_at": "2026-12-09T15:50:07"}
-{"source": "baidu", "rank": 1, "title": "“卖导弹的小姐姐”又来中国航展了", "hot_value": 7713696, "duration": 9600, "top_rank_today": 1, "fetched_at": "2026-12-09T15:50:08"}
-{"source": "baidu", "rank": 2, "title": "30年航展 见证航空工业时代跨越", "hot_value": 7616030, "duration": 180, "top_rank_today": 2, "fetched_at": "2026-12-09T15:50:08"}
-{"source": "baidu", "rank": 3, "title": "两张相隔30年的照片让人绷不住了", "hot_value": 7520613, "duration": 14280, "top_rank_today": 3, "fetched_at": "2026-12-09T15:50:08"}
-{"source": "baidu", "rank": 4, "title": "“风语者”仅剩一人", "hot_value": 7424051, "duration": 1860, "top_rank_today": 4, "fetched_at": "2026-12-09T15:50:08"}
-{"source": "baidu", "rank": 5, "title": "“178厘米儿子不满14岁还得挂儿科”", "hot_value": 7328861, "duration": 5940, "top_rank_today": 5, "fetched_at": "2026-12-09T15:50:08"}
-{"source": "baidu", "rank": 6, "title": "“请4休9”拼假模式走红", "hot_value": 7231415, "duration": 8520, "top_rank_today": 4, "fetched_at": "2026-12-09T15:50:08"}
-{"source": "baidu", "rank": 7, "title": "为什么中国车主喜欢又大又长的车", "hot_value": 7141527, "duration": 660, "top_rank_today": 7, "fetched_at": "2026-12-09T15:50:08"}
-{"source": "baidu", "rank": 8, "title": "现在的馒头界早已是next level", "hot_value": 7045320, "duration": 1020, "top_rank_today": 7, "fetched_at": "2026-12-09T15:50:08"}
-{"source": "baidu", "rank": 9, "title": "钢铁侠演员歧视亚裔被怼：别来上海了", "hot_value": 6948632, "duration": 6540, "top_rank_today": 9, "fetched_at": "2026-12-09T15:50:08"}
-{"source": "baidu", "rank": 10, "title": "孕妇过安检会致胎儿畸形？谣言", "hot_value": 6850803, "duration": 7800, "top_rank_today": 10, "fetched_at": "2026-12-09T15:50:08"}
+{"source": "weibo", "rank": 1, "title": "山东艺考被曝多名考生睫毛被剪掉", "hot_value": 1103573, "duration": 18720, "top_rank_today": 1, "fetched_at": "2026-12-10T15:50:04"}
+{"source": "weibo", "rank": 2, "title": "特朗普演讲时突然叫外孙女上台", "hot_value": 796029, "duration": 1800, "top_rank_today": 2, "fetched_at": "2026-12-10T15:50:04"}
+{"source": "weibo", "rank": 3, "title": "高铁将2分钟水下穿长江", "hot_value": 653418, "duration": 14160, "top_rank_today": 3, "fetched_at": "2026-12-10T15:50:04"}
+{"source": "weibo", "rank": 4, "title": "唐九洲曾被通知不许和某位艺人同台", "hot_value": 636658, "duration": 7560, "top_rank_today": 4, "fetched_at": "2026-12-10T15:50:04"}
+{"source": "weibo", "rank": 5, "title": "华为星芒降价", "hot_value": 398199, "duration": 4140, "top_rank_today": 2, "fetched_at": "2026-12-10T15:50:04"}
+{"source": "weibo", "rank": 6, "title": "马天宇穿王子璇的毛衣", "hot_value": 397310, "duration": 4200, "top_rank_today": 6, "fetched_at": "2026-12-10T15:50:04"}
+{"source": "weibo", "rank": 7, "title": "美国游客在菲律宾当众割喉大学生", "hot_value": 396511, "duration": 3180, "top_rank_today": 7, "fetched_at": "2026-12-10T15:50:04"}
+{"source": "weibo", "rank": 8, "title": "连出国上学也能通勤了", "hot_value": 395463, "duration": 4080, "top_rank_today": 8, "fetched_at": "2026-12-10T15:50:04"}
+{"source": "weibo", "rank": 9, "title": "西安交大车辆被贴举报副教授信件", "hot_value": 393377, "duration": 3720, "top_rank_today": 8, "fetched_at": "2026-12-10T15:50:04"}
+{"source": "weibo", "rank": 10, "title": "湖南卫视跨年演唱会官宣", "hot_value": 393132, "duration": 12960, "top_rank_today": 6, "fetched_at": "2026-12-10T15:50:04"}
+{"source": "douyin", "rank": 1, "title": "皇马4:2阿森纳", "hot_value": 12121216, "duration": 16080, "top_rank_today": 1, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "douyin", "rank": 2, "title": "第十六届中国航展", "hot_value": 11137107, "duration": 57000, "top_rank_today": 2, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "douyin", "rank": 3, "title": "大国重器 以命铸之", "hot_value": 10944151, "duration": 840, "top_rank_today": 3, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "douyin", "rank": 4, "title": "英伟达回应黄仁勋降薪", "hot_value": 10888623, "duration": 18720, "top_rank_today": 3, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "douyin", "rank": 5, "title": "A股大爆发", "hot_value": 10341717, "duration": 9960, "top_rank_today": 1, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "douyin", "rank": 6, "title": "王一博同款岚图梦想家", "hot_value": 10307105, "duration": 22500, "top_rank_today": 6, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "douyin", "rank": 7, "title": "专家称美联储加息对A股影响不大", "hot_value": 10272494, "duration": 10620, "top_rank_today": 1, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "douyin", "rank": 8, "title": "这才是地方美食的实力", "hot_value": 9187638, "duration": 12720, "top_rank_today": 6, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "douyin", "rank": 9, "title": "美联储宣布加息25个基点", "hot_value": 9175392, "duration": 30300, "top_rank_today": 1, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "douyin", "rank": 10, "title": "碣石民俗巡游太震撼了", "hot_value": 9173959, "duration": 25560, "top_rank_today": 8, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "toutiao", "rank": 1, "title": "梁杰财家属获募款超1000万美元", "hot_value": 32495886, "duration": 8880, "top_rank_today": 1, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "toutiao", "rank": 2, "title": "高市早苗登顶福布斯榜单遭日媒讽刺", "hot_value": 29403494, "duration": 7080, "top_rank_today": 2, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "toutiao", "rank": 3, "title": "开局之年新场景里看活力", "hot_value": 26605381, "duration": 1920, "top_rank_today": 3, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "toutiao", "rank": 4, "title": "美联储发布会后世界突然变盘", "hot_value": 21782644, "duration": 5160, "top_rank_today": 4, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "toutiao", "rank": 5, "title": "曝山东艺考多名考生睫毛被剪掉", "hot_value": 19709751, "duration": 8100, "top_rank_today": 5, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "toutiao", "rank": 6, "title": "国医大师许润三逝世 享年100岁", "hot_value": 16136979, "duration": 3480, "top_rank_today": 5, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "toutiao", "rank": 7, "title": "男子取保候审期间持箭杀人案开庭", "hot_value": 13211841, "duration": 4260, "top_rank_today": 7, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "toutiao", "rank": 8, "title": "女子长期吃生牛肉排出4米长绦虫", "hot_value": 10816941, "duration": 13860, "top_rank_today": 5, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "toutiao", "rank": 9, "title": "美联储鹰派加息意味着什么", "hot_value": 9787573, "duration": 3360, "top_rank_today": 9, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "toutiao", "rank": 10, "title": "黑龙江塔河-38℃鱼出水瞬间被冻住", "hot_value": 8856162, "duration": 180, "top_rank_today": 9, "fetched_at": "2026-12-10T15:50:07"}
+{"source": "baidu", "rank": 1, "title": "东北师范大学将迎109天超长暑假", "hot_value": 7712510, "duration": 6120, "top_rank_today": 1, "fetched_at": "2026-12-10T15:50:09"}
+{"source": "baidu", "rank": 2, "title": "中式生活何以走红海外", "hot_value": 7615901, "duration": 1620, "top_rank_today": 2, "fetched_at": "2026-12-10T15:50:09"}
+{"source": "baidu", "rank": 3, "title": "油价不作调整", "hot_value": 7524101, "duration": 1080, "top_rank_today": 3, "fetched_at": "2026-12-10T15:50:09"}
+{"source": "baidu", "rank": 4, "title": "浙江宣传：梁杰财之死 必须有一个交代", "hot_value": 7429012, "duration": 8520, "top_rank_today": 3, "fetched_at": "2026-12-10T15:50:09"}
+{"source": "baidu", "rank": 5, "title": "顺丰道歉：涉事人员全部停职", "hot_value": 7330976, "duration": 16080, "top_rank_today": 4, "fetched_at": "2026-12-10T15:50:09"}
+{"source": "baidu", "rank": 6, "title": "森林北辅导女儿作业被气得狂撸铁", "hot_value": 7232761, "duration": 5880, "top_rank_today": 6, "fetched_at": "2026-12-10T15:50:09"}
+{"source": "baidu", "rank": 7, "title": "“梭哈哥”一根腕带卖68万敛财", "hot_value": 7137322, "duration": 8880, "top_rank_today": 4, "fetched_at": "2026-12-10T15:50:09"}
+{"source": "baidu", "rank": 8, "title": "谁在批量生产“苦命人”", "hot_value": 7040284, "duration": 15720, "top_rank_today": 3, "fetched_at": "2026-12-10T15:50:09"}
+{"source": "baidu", "rank": 9, "title": "“试飞英雄”黄炳新这封遗书就3句话", "hot_value": 6946519, "duration": 11040, "top_rank_today": 9, "fetched_at": "2026-12-10T15:50:09"}
+{"source": "baidu", "rank": 10, "title": "“孕中期妈妈千里寻夫”系剧本", "hot_value": 6851244, "duration": 16380, "top_rank_today": 10, "fetched_at": "2026-12-10T15:50:09"}
 ```
