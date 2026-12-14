@@ -1,46 +1,46 @@
 # 热搜数据
 
-更新时间：2026-12-13 15:50:05
+更新时间：2026-12-14 15:50:11
 
 ```jsonl
-{"source": "weibo", "rank": 1, "title": "王楚钦3比4雨果", "hot_value": 1921521, "duration": 3960, "top_rank_today": 1, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "weibo", "rank": 2, "title": "王楚钦懊恼打丢关键球用头撞球桌", "hot_value": 956513, "duration": 3120, "top_rank_today": 2, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "weibo", "rank": 3, "title": "多项举措推动经济持续向新向优向好", "hot_value": 725473, "duration": 900, "top_rank_today": 3, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "weibo", "rank": 4, "title": "现在就出发5 金晨王楚然", "hot_value": 715102, "duration": 10920, "top_rank_today": 4, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "weibo", "rank": 5, "title": "雨果回应4比3王楚钦", "hot_value": 534785, "duration": 540, "top_rank_today": 5, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "weibo", "rank": 6, "title": "国家公祭日南京地铁有1站只过不停", "hot_value": 515429, "duration": 8340, "top_rank_today": 1, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "weibo", "rank": 7, "title": "被家暴13年女子丈夫人前人后两张皮", "hot_value": 416990, "duration": 4740, "top_rank_today": 6, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "weibo", "rank": 8, "title": "A股调整明起实施", "hot_value": 377201, "duration": 5280, "top_rank_today": 5, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "weibo", "rank": 9, "title": "医保惠民政策落地见效", "hot_value": 317808, "duration": 900, "top_rank_today": 9, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "weibo", "rank": 10, "title": "现在就出发5", "hot_value": 316186, "duration": 4620, "top_rank_today": 4, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "douyin", "rank": 1, "title": "习近平赴美国出席G20峰会", "hot_value": 12110187, "duration": 18540, "top_rank_today": 1, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "douyin", "rank": 2, "title": "盘点航展多国飞行队名场面", "hot_value": 11724976, "duration": 57000, "top_rank_today": 2, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "douyin", "rank": 3, "title": "G20峰会在即，世界期待中国声音", "hot_value": 11610486, "duration": 660, "top_rank_today": 3, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "douyin", "rank": 4, "title": "吕德华英雄会S2冠军之争", "hot_value": 11286100, "duration": 57000, "top_rank_today": 2, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "douyin", "rank": 5, "title": "在中国航展看到了未来战争形态", "hot_value": 10599872, "duration": 18240, "top_rank_today": 5, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "douyin", "rank": 6, "title": "双子座流星雨将迎来极大", "hot_value": 10443102, "duration": 17640, "top_rank_today": 6, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "douyin", "rank": 7, "title": "退役空军老兵在航展圆梦了", "hot_value": 9342046, "duration": 22560, "top_rank_today": 7, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "douyin", "rank": 8, "title": "特殊视角解锁中国航空实力", "hot_value": 9335425, "duration": 6960, "top_rank_today": 8, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "douyin", "rank": 9, "title": "加快推进“六张网”规划建设", "hot_value": 9301533, "duration": 660, "top_rank_today": 9, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "douyin", "rank": 10, "title": "骑士106:116不敌勇士", "hot_value": 9213905, "duration": 12120, "top_rank_today": 10, "fetched_at": "2026-12-13T15:50:03"}
-{"source": "toutiao", "rank": 1, "title": "今年国家公祭仪式没有幸存者到场", "hot_value": 60578539, "duration": 10320, "top_rank_today": 1, "fetched_at": "2026-12-13T15:50:04"}
-{"source": "toutiao", "rank": 2, "title": "泽连斯基回应被指责忘恩负义", "hot_value": 33246207, "duration": 8880, "top_rank_today": 2, "fetched_at": "2026-12-13T15:50:04"}
-{"source": "toutiao", "rank": 3, "title": "锚定合作初心笃行多边主义", "hot_value": 54813729, "duration": 480, "top_rank_today": 3, "fetched_at": "2026-12-13T15:50:04"}
-{"source": "toutiao", "rank": 4, "title": "南京市民沿城墙凭吊大屠杀遇难同胞", "hot_value": 49597513, "duration": 2880, "top_rank_today": 4, "fetched_at": "2026-12-13T15:50:04"}
-{"source": "toutiao", "rank": 5, "title": "王楚钦3-4惜败雨果无缘男单决赛", "hot_value": 44877685, "duration": 4440, "top_rank_today": 5, "fetched_at": "2026-12-13T15:50:04"}
-{"source": "toutiao", "rank": 6, "title": "奥迪A6L价格低至26万", "hot_value": 40607009, "duration": 780, "top_rank_today": 6, "fetched_at": "2026-12-13T15:50:04"}
-{"source": "toutiao", "rank": 7, "title": "坐飞机带充电宝要求再升级", "hot_value": 27219692, "duration": 19500, "top_rank_today": 2, "fetched_at": "2026-12-13T15:50:04"}
-{"source": "toutiao", "rank": 8, "title": "香港举行南京大屠杀死难者公祭仪式", "hot_value": 22285599, "duration": 11280, "top_rank_today": 1, "fetched_at": "2026-12-13T15:50:04"}
-{"source": "toutiao", "rank": 9, "title": "把握主动锐意进取做好明年经济工作", "hot_value": 30082412, "duration": 600, "top_rank_today": 9, "fetched_at": "2026-12-13T15:50:04"}
-{"source": "toutiao", "rank": 10, "title": "孙颖莎挺进女单决赛", "hot_value": 20164844, "duration": 13080, "top_rank_today": 2, "fetched_at": "2026-12-13T15:50:04"}
-{"source": "baidu", "rank": 1, "title": "王楚钦3比4不敌雨果无缘决赛", "hot_value": 7714041, "duration": 4500, "top_rank_today": 1, "fetched_at": "2026-12-13T15:50:05"}
-{"source": "baidu", "rank": 2, "title": "G20峰会看点前瞻", "hot_value": 7617923, "duration": 120, "top_rank_today": 2, "fetched_at": "2026-12-13T15:50:05"}
-{"source": "baidu", "rank": 3, "title": "王艺迪与孙颖莎会师决赛", "hot_value": 7520422, "duration": 780, "top_rank_today": 3, "fetched_at": "2026-12-13T15:50:05"}
-{"source": "baidu", "rank": 4, "title": "理发35元 顾客转账1035元潇洒离开", "hot_value": 7427046, "duration": 9660, "top_rank_today": 3, "fetched_at": "2026-12-13T15:50:05"}
-{"source": "baidu", "rank": 5, "title": "南京大屠杀照片震动欧美", "hot_value": 7334131, "duration": 6060, "top_rank_today": 5, "fetched_at": "2026-12-13T15:50:05"}
-{"source": "baidu", "rank": 6, "title": "财政部：将适当提高养老金", "hot_value": 7236704, "duration": 5940, "top_rank_today": 6, "fetched_at": "2026-12-13T15:50:05"}
-{"source": "baidu", "rank": 7, "title": "刘奕君被冒名买高铁票又退票", "hot_value": 7140496, "duration": 1620, "top_rank_today": 7, "fetched_at": "2026-12-13T15:50:05"}
-{"source": "baidu", "rank": 8, "title": "一组数据看经济蓬勃新动能", "hot_value": 7043503, "duration": 240, "top_rank_today": 8, "fetched_at": "2026-12-13T15:50:05"}
-{"source": "baidu", "rank": 9, "title": "航展最催泪一瞬：战鹰拉出6道白烟", "hot_value": 6945745, "duration": 8640, "top_rank_today": 9, "fetched_at": "2026-12-13T15:50:05"}
-{"source": "baidu", "rank": 10, "title": "“全麻一次记忆力退三年”系误区", "hot_value": 6854274, "duration": 17640, "top_rank_today": 10, "fetched_at": "2026-12-13T15:50:05"}
+{"source": "weibo", "rank": 1, "title": "会宁5.8级地震61遇难121伤", "hot_value": 1184423, "duration": 9540, "top_rank_today": 1, "fetched_at": "2026-12-14T15:50:03"}
+{"source": "weibo", "rank": 2, "title": "青稚单挑野猫", "hot_value": 886492, "duration": 60, "top_rank_today": 2, "fetched_at": "2026-12-14T15:50:03"}
+{"source": "weibo", "rank": 3, "title": "一起看今天的G20峰会举办地", "hot_value": 691953, "duration": 11940, "top_rank_today": 3, "fetched_at": "2026-12-14T15:50:03"}
+{"source": "weibo", "rank": 4, "title": "孙颖莎晒国乒大合影", "hot_value": 678246, "duration": 7260, "top_rank_today": 2, "fetched_at": "2026-12-14T15:50:03"}
+{"source": "weibo", "rank": 5, "title": "GPT6.3实测西安宣传片", "hot_value": 661425, "duration": 600, "top_rank_today": 4, "fetched_at": "2026-12-14T15:50:03"}
+{"source": "weibo", "rank": 6, "title": "王楚然现发4发文告别", "hot_value": 644280, "duration": 1380, "top_rank_today": 4, "fetched_at": "2026-12-14T15:50:03"}
+{"source": "weibo", "rank": 7, "title": "家长群里一句精神疾病致孩子被迫休学", "hot_value": 629116, "duration": 19920, "top_rank_today": 6, "fetched_at": "2026-12-14T15:50:03"}
+{"source": "weibo", "rank": 8, "title": "文班亚马绝杀超时", "hot_value": 612509, "duration": 14760, "top_rank_today": 2, "fetched_at": "2026-12-14T15:50:03"}
+{"source": "weibo", "rank": 9, "title": "甘肃会宁地震致甘肃6380间房屋倒损", "hot_value": 593188, "duration": 12420, "top_rank_today": 1, "fetched_at": "2026-12-14T15:50:03"}
+{"source": "weibo", "rank": 10, "title": "云初令弹幕破亿", "hot_value": 578782, "duration": 720, "top_rank_today": 9, "fetched_at": "2026-12-14T15:50:03"}
+{"source": "douyin", "rank": 1, "title": "习近平对甘肃会宁地震作出重要指示", "hot_value": 12191028, "duration": 19800, "top_rank_today": 1, "fetched_at": "2026-12-14T15:50:04"}
+{"source": "douyin", "rank": 2, "title": "一起秒懂G20", "hot_value": 10695748, "duration": 31320, "top_rank_today": 2, "fetched_at": "2026-12-14T15:50:04"}
+{"source": "douyin", "rank": 3, "title": "提出倡议推动合作传递信心", "hot_value": 10561215, "duration": 18540, "top_rank_today": 3, "fetched_at": "2026-12-14T15:50:04"}
+{"source": "douyin", "rank": 4, "title": "水晶宫2:1击败曼联", "hot_value": 10100632, "duration": 30000, "top_rank_today": 4, "fetched_at": "2026-12-14T15:50:04"}
+{"source": "douyin", "rank": 5, "title": "俄外长拉夫罗夫抵达美国迈阿密", "hot_value": 9379511, "duration": 27480, "top_rank_today": 1, "fetched_at": "2026-12-14T15:50:04"}
+{"source": "douyin", "rank": 6, "title": "三个维度读懂明年经济工作", "hot_value": 7743109, "duration": 18540, "top_rank_today": 6, "fetched_at": "2026-12-14T15:50:04"}
+{"source": "douyin", "rank": 7, "title": "真的没有一个人要吗", "hot_value": 7735880, "duration": 57000, "top_rank_today": 5, "fetched_at": "2026-12-14T15:50:04"}
+{"source": "douyin", "rank": 8, "title": "美团辟谣“骑手生日当天被封号”", "hot_value": 7723008, "duration": 1980, "top_rank_today": 8, "fetched_at": "2026-12-14T15:50:04"}
+{"source": "douyin", "rank": 9, "title": "孙颖莎获WTT香港总决赛女单冠军", "hot_value": 7721718, "duration": 57000, "top_rank_today": 6, "fetched_at": "2026-12-14T15:50:04"}
+{"source": "douyin", "rank": 10, "title": "甘肃会宁地震已致61人遇难", "hot_value": 7714830, "duration": 10140, "top_rank_today": 10, "fetched_at": "2026-12-14T15:50:04"}
+{"source": "toutiao", "rank": 1, "title": "武汉82趟列车临时停运", "hot_value": 43549933, "duration": 6180, "top_rank_today": 1, "fetched_at": "2026-12-14T15:50:06"}
+{"source": "toutiao", "rank": 2, "title": "特朗普补充习近平专机抵达画面", "hot_value": 32262584, "duration": 5220, "top_rank_today": 2, "fetched_at": "2026-12-14T15:50:06"}
+{"source": "toutiao", "rank": 3, "title": "全球经济治理的中国答卷", "hot_value": 35655670, "duration": 18240, "top_rank_today": 3, "fetched_at": "2026-12-14T15:50:06"}
+{"source": "toutiao", "rank": 4, "title": "甘肃宁夏各预拨2000万应对抗震救灾", "hot_value": 29192393, "duration": 14640, "top_rank_today": 1, "fetched_at": "2026-12-14T15:50:06"}
+{"source": "toutiao", "rank": 5, "title": "特朗普催泽连斯基“尽快议和”", "hot_value": 23900710, "duration": 5280, "top_rank_today": 4, "fetched_at": "2026-12-14T15:50:06"}
+{"source": "toutiao", "rank": 6, "title": "养老金可持续性该怎么看", "hot_value": 21626257, "duration": 1560, "top_rank_today": 6, "fetched_at": "2026-12-14T15:50:06"}
+{"source": "toutiao", "rank": 7, "title": "甘肃会宁地震已致61人遇难", "hot_value": 39405609, "duration": 10320, "top_rank_today": 6, "fetched_at": "2026-12-14T15:50:06"}
+{"source": "toutiao", "rank": 8, "title": "卢秀燕或将面对八年市政的全面翻查", "hot_value": 17706081, "duration": 1320, "top_rank_today": 8, "fetched_at": "2026-12-14T15:50:06"}
+{"source": "toutiao", "rank": 9, "title": "多项举措推动经济持续向新向优向好", "hot_value": 19568246, "duration": 48840, "top_rank_today": 9, "fetched_at": "2026-12-14T15:50:06"}
+{"source": "toutiao", "rank": 10, "title": "会宁村民震后自发为救护车铲雪清路", "hot_value": 26414370, "duration": 6420, "top_rank_today": 10, "fetched_at": "2026-12-14T15:50:06"}
+{"source": "baidu", "rank": 1, "title": "武汉82趟列车临时停运", "hot_value": 7712514, "duration": 2940, "top_rank_today": 1, "fetched_at": "2026-12-14T15:50:11"}
+{"source": "baidu", "rank": 2, "title": "70秒看懂G20峰会是个什么会", "hot_value": 7616352, "duration": 18300, "top_rank_today": 2, "fetched_at": "2026-12-14T15:50:11"}
+{"source": "baidu", "rank": 3, "title": "甘肃地震已致61人遇难百余人受伤", "hot_value": 7523273, "duration": 10080, "top_rank_today": 3, "fetched_at": "2026-12-14T15:50:11"}
+{"source": "baidu", "rank": 4, "title": "兰州大学发布紧急通知", "hot_value": 7426086, "duration": 9720, "top_rank_today": 4, "fetched_at": "2026-12-14T15:50:11"}
+{"source": "baidu", "rank": 5, "title": "1米83艺考女生从207斤减到110斤", "hot_value": 7329071, "duration": 8520, "top_rank_today": 5, "fetched_at": "2026-12-14T15:50:11"}
+{"source": "baidu", "rank": 6, "title": "甘肃会宁地震已致甘肃6380间房屋倒损", "hot_value": 7238196, "duration": 12960, "top_rank_today": 5, "fetched_at": "2026-12-14T15:50:11"}
+{"source": "baidu", "rank": 7, "title": "专家解读甘肃会宁5.8级地震", "hot_value": 7136692, "duration": 660, "top_rank_today": 7, "fetched_at": "2026-12-14T15:50:11"}
+{"source": "baidu", "rank": 8, "title": "看见中国经济的确定性力量", "hot_value": 7045292, "duration": 17880, "top_rank_today": 8, "fetched_at": "2026-12-14T15:50:11"}
+{"source": "baidu", "rank": 9, "title": "3年期和5年期银行定期存款利率降了", "hot_value": 6947361, "duration": 7500, "top_rank_today": 1, "fetched_at": "2026-12-14T15:50:11"}
+{"source": "baidu", "rank": 10, "title": "美团辟谣骑手生日当天被封号", "hot_value": 6858701, "duration": 2280, "top_rank_today": 10, "fetched_at": "2026-12-14T15:50:11"}
 ```
