@@ -1,46 +1,46 @@
 # 热搜数据
 
-更新时间：2026-12-16 15:50:06
+更新时间：2026-12-17 15:50:07
 
 ```jsonl
-{"source": "weibo", "rank": 1, "title": "特朗普突然结束发言说我要走了", "hot_value": 1126205, "duration": 4200, "top_rank_today": 1, "fetched_at": "2026-12-16T15:50:03"}
-{"source": "weibo", "rank": 2, "title": "中美元首达成重要共识", "hot_value": 833498, "duration": 11700, "top_rank_today": 1, "fetched_at": "2026-12-16T15:50:03"}
-{"source": "weibo", "rank": 3, "title": "三个始终有利于为智能技术发展明方向", "hot_value": 624067, "duration": 2460, "top_rank_today": 3, "fetched_at": "2026-12-16T15:50:03"}
-{"source": "weibo", "rank": 4, "title": "复联5遭差评", "hot_value": 310911, "duration": 10020, "top_rank_today": 2, "fetched_at": "2026-12-16T15:50:03"}
-{"source": "weibo", "rank": 5, "title": "12306回应铁路小站只停靠1分钟", "hot_value": 309407, "duration": 8580, "top_rank_today": 2, "fetched_at": "2026-12-16T15:50:03"}
-{"source": "weibo", "rank": 6, "title": "张家齐把鲁豫说哭了", "hot_value": 307003, "duration": 1860, "top_rank_today": 6, "fetched_at": "2026-12-16T15:50:03"}
-{"source": "weibo", "rank": 7, "title": "贝儿刚出道就官宣跨年晚会", "hot_value": 306123, "duration": 3720, "top_rank_today": 6, "fetched_at": "2026-12-16T15:50:03"}
-{"source": "weibo", "rank": 8, "title": "退出全国统一黑羽绒服群聊", "hot_value": 303422, "duration": 3600, "top_rank_today": 7, "fetched_at": "2026-12-16T15:50:03"}
-{"source": "weibo", "rank": 9, "title": "中国经济基础稳韧性强后劲足", "hot_value": 300151, "duration": 2880, "top_rank_today": 9, "fetched_at": "2026-12-16T15:50:03"}
-{"source": "weibo", "rank": 10, "title": "中美元首晚宴现场", "hot_value": 297106, "duration": 780, "top_rank_today": 10, "fetched_at": "2026-12-16T15:50:03"}
-{"source": "douyin", "rank": 1, "title": "我的年度总结是吃好玩好", "hot_value": 12111458, "duration": 57000, "top_rank_today": 1, "fetched_at": "2026-12-16T15:50:04"}
-{"source": "douyin", "rank": 2, "title": "国防部批日本推进新型军国主义", "hot_value": 12001728, "duration": 57000, "top_rank_today": 2, "fetched_at": "2026-12-16T15:50:04"}
-{"source": "douyin", "rank": 3, "title": "我国成功发射一箭双星", "hot_value": 10623897, "duration": 2820, "top_rank_today": 3, "fetched_at": "2026-12-16T15:50:04"}
-{"source": "douyin", "rank": 4, "title": "拉夫罗夫G20回应默茨纳粹言论", "hot_value": 10488951, "duration": 6900, "top_rank_today": 4, "fetched_at": "2026-12-16T15:50:04"}
-{"source": "douyin", "rank": 5, "title": "蓝海龟振翅告别高崎机场", "hot_value": 9716899, "duration": 1500, "top_rank_today": 5, "fetched_at": "2026-12-16T15:50:04"}
-{"source": "douyin", "rank": 6, "title": "马刺客场117:113险胜骑士", "hot_value": 8430758, "duration": 7020, "top_rank_today": 5, "fetched_at": "2026-12-16T15:50:04"}
-{"source": "douyin", "rank": 7, "title": "旅韩大熊猫睿宝辉宝平安回国", "hot_value": 8274867, "duration": 3600, "top_rank_today": 6, "fetched_at": "2026-12-16T15:50:04"}
-{"source": "douyin", "rank": 8, "title": "明年经济三类人群迎利好", "hot_value": 8272526, "duration": 2820, "top_rank_today": 6, "fetched_at": "2026-12-16T15:50:04"}
-{"source": "douyin", "rank": 9, "title": "哈尔滨冰雪大世界正式开园", "hot_value": 7832568, "duration": 19920, "top_rank_today": 8, "fetched_at": "2026-12-16T15:50:04"}
-{"source": "douyin", "rank": 10, "title": "11月辟谣榜", "hot_value": 7827876, "duration": 57000, "top_rank_today": 8, "fetched_at": "2026-12-16T15:50:04"}
-{"source": "toutiao", "rank": 1, "title": "特朗普：不支持台湾地区领导人的举动", "hot_value": 25357001, "duration": 12180, "top_rank_today": 1, "fetched_at": "2026-12-16T15:50:05"}
-{"source": "toutiao", "rank": 2, "title": "特朗普：美国愿向中国出口更多芯片", "hot_value": 22943963, "duration": 11280, "top_rank_today": 2, "fetched_at": "2026-12-16T15:50:05"}
-{"source": "toutiao", "rank": 3, "title": "全国用电突破历史 电力供应平稳", "hot_value": 20760556, "duration": 2760, "top_rank_today": 3, "fetched_at": "2026-12-16T15:50:05"}
-{"source": "toutiao", "rank": 4, "title": "女主持人回应被巴菲特列入遗嘱", "hot_value": 12591914, "duration": 2100, "top_rank_today": 4, "fetched_at": "2026-12-16T15:50:05"}
-{"source": "toutiao", "rank": 5, "title": "高市G20合影站最后让日网民破防", "hot_value": 18784928, "duration": 900, "top_rank_today": 5, "fetched_at": "2026-12-16T15:50:05"}
-{"source": "toutiao", "rank": 6, "title": "龙餐馆进入奥斯卡国际影片短名单", "hot_value": 10309387, "duration": 15120, "top_rank_today": 6, "fetched_at": "2026-12-16T15:50:05"}
-{"source": "toutiao", "rank": 7, "title": "特朗普批泽连斯基不是一个好总统", "hot_value": 9328319, "duration": 2460, "top_rank_today": 4, "fetched_at": "2026-12-16T15:50:05"}
-{"source": "toutiao", "rank": 8, "title": "多国政要现场边吃边互动交谈", "hot_value": 15379798, "duration": 5700, "top_rank_today": 5, "fetched_at": "2026-12-16T15:50:05"}
-{"source": "toutiao", "rank": 9, "title": "11月份经济运行总体平稳", "hot_value": 11393635, "duration": 2760, "top_rank_today": 9, "fetched_at": "2026-12-16T15:50:05"}
-{"source": "toutiao", "rank": 10, "title": "河南这场雪破纪录了", "hot_value": 7637382, "duration": 3660, "top_rank_today": 4, "fetched_at": "2026-12-16T15:50:05"}
-{"source": "baidu", "rank": 1, "title": "特朗普突然结束发言：要和习主席晚宴", "hot_value": 7713300, "duration": 8460, "top_rank_today": 1, "fetched_at": "2026-12-16T15:50:06"}
-{"source": "baidu", "rank": 2, "title": "经济全球化仍是时代大势", "hot_value": 7617575, "duration": 1200, "top_rank_today": 2, "fetched_at": "2026-12-16T15:50:06"}
-{"source": "baidu", "rank": 3, "title": "雪天有人点外卖存负罪感 外卖员回应", "hot_value": 7522394, "duration": 6720, "top_rank_today": 3, "fetched_at": "2026-12-16T15:50:06"}
-{"source": "baidu", "rank": 4, "title": "超4000万部手机定位信息泄露", "hot_value": 7428031, "duration": 3660, "top_rank_today": 4, "fetched_at": "2026-12-16T15:50:06"}
-{"source": "baidu", "rank": 5, "title": "特朗普：不支持台湾地区领导人的举动", "hot_value": 7331877, "duration": 10020, "top_rank_today": 5, "fetched_at": "2026-12-16T15:50:06"}
-{"source": "baidu", "rank": 6, "title": "中美元首达成重要共识", "hot_value": 7238572, "duration": 11820, "top_rank_today": 1, "fetched_at": "2026-12-16T15:50:06"}
-{"source": "baidu", "rank": 7, "title": "第四套人民币贰角纸币上的姑娘是谁", "hot_value": 7139352, "duration": 15960, "top_rank_today": 3, "fetched_at": "2026-12-16T15:50:06"}
-{"source": "baidu", "rank": 8, "title": "G20经贸合作在全球形成良好示范效应", "hot_value": 7040293, "duration": 1200, "top_rank_today": 8, "fetched_at": "2026-12-16T15:50:06"}
-{"source": "baidu", "rank": 9, "title": "特朗普：乌克兰永远不会加入北约", "hot_value": 6951761, "duration": 12660, "top_rank_today": 7, "fetched_at": "2026-12-16T15:50:06"}
-{"source": "baidu", "rank": 10, "title": "“未央宫是后来堆的假遗址”系谣言", "hot_value": 6853717, "duration": 18300, "top_rank_today": 10, "fetched_at": "2026-12-16T15:50:06"}
+{"source": "weibo", "rank": 1, "title": "羊年春晚官宣", "hot_value": 1155471, "duration": 18900, "top_rank_today": 1, "fetched_at": "2026-12-17T15:50:02"}
+{"source": "weibo", "rank": 2, "title": "特朗普说美国不卖中国也能造好芯片", "hot_value": 843454, "duration": 10080, "top_rank_today": 2, "fetched_at": "2026-12-17T15:50:02"}
+{"source": "weibo", "rank": 3, "title": "中国在G20发出强音", "hot_value": 637838, "duration": 2040, "top_rank_today": 3, "fetched_at": "2026-12-17T15:50:02"}
+{"source": "weibo", "rank": 4, "title": "现在就出发", "hot_value": 446468, "duration": 6480, "top_rank_today": 4, "fetched_at": "2026-12-17T15:50:02"}
+{"source": "weibo", "rank": 5, "title": "高市早苗直呼意大利总理名字引群嘲", "hot_value": 303096, "duration": 15540, "top_rank_today": 2, "fetched_at": "2026-12-17T15:50:02"}
+{"source": "weibo", "rank": 6, "title": "易烊千玺喜欢自驾的原因", "hot_value": 302869, "duration": 600, "top_rank_today": 6, "fetched_at": "2026-12-17T15:50:02"}
+{"source": "weibo", "rank": 7, "title": "易立竞都拿白小纯青稚没办法吗", "hot_value": 300138, "duration": 1980, "top_rank_today": 6, "fetched_at": "2026-12-17T15:50:02"}
+{"source": "weibo", "rank": 8, "title": "NBA交易", "hot_value": 298288, "duration": 11940, "top_rank_today": 4, "fetched_at": "2026-12-17T15:50:02"}
+{"source": "weibo", "rank": 9, "title": "统筹好近中远期发展", "hot_value": 296623, "duration": 2220, "top_rank_today": 9, "fetched_at": "2026-12-17T15:50:02"}
+{"source": "weibo", "rank": 10, "title": "掘金甩掉戈登的7530万合同", "hot_value": 294558, "duration": 6000, "top_rank_today": 8, "fetched_at": "2026-12-17T15:50:02"}
+{"source": "douyin", "rank": 1, "title": "羊年春晚主题主标识发布", "hot_value": 11825041, "duration": 17460, "top_rank_today": 1, "fetched_at": "2026-12-17T15:50:04"}
+{"source": "douyin", "rank": 2, "title": "菲副总统莎拉弹劾案今日裁决", "hot_value": 11113610, "duration": 3420, "top_rank_today": 2, "fetched_at": "2026-12-17T15:50:04"}
+{"source": "douyin", "rank": 3, "title": "海南自贸港发布封关一年成绩单", "hot_value": 11101726, "duration": 1260, "top_rank_today": 3, "fetched_at": "2026-12-17T15:50:04"}
+{"source": "douyin", "rank": 4, "title": "谷歌发布新版Gemini智能体", "hot_value": 11090719, "duration": 33300, "top_rank_today": 2, "fetched_at": "2026-12-17T15:50:04"}
+{"source": "douyin", "rank": 5, "title": "火爆AI圈的JEPA到底是什么", "hot_value": 10518516, "duration": 31800, "top_rank_today": 4, "fetched_at": "2026-12-17T15:50:04"}
+{"source": "douyin", "rank": 6, "title": "抖音热点记忆2026", "hot_value": 10486190, "duration": 7020, "top_rank_today": 6, "fetched_at": "2026-12-17T15:50:04"}
+{"source": "douyin", "rank": 7, "title": "C罗双响获生涯991球", "hot_value": 9340891, "duration": 27300, "top_rank_today": 7, "fetched_at": "2026-12-17T15:50:04"}
+{"source": "douyin", "rank": 8, "title": "好朋友是生活的解药", "hot_value": 9326546, "duration": 57000, "top_rank_today": 4, "fetched_at": "2026-12-17T15:50:04"}
+{"source": "douyin", "rank": 9, "title": "我国团队刷新超导转变温度纪录", "hot_value": 9278464, "duration": 1200, "top_rank_today": 9, "fetched_at": "2026-12-17T15:50:04"}
+{"source": "douyin", "rank": 10, "title": "雪中悍刀行动画开播", "hot_value": 9246441, "duration": 8220, "top_rank_today": 8, "fetched_at": "2026-12-17T15:50:04"}
+{"source": "toutiao", "rank": 1, "title": "羊年春晚官宣", "hot_value": 10231861, "duration": 16500, "top_rank_today": 1, "fetched_at": "2026-12-17T15:50:05"}
+{"source": "toutiao", "rank": 2, "title": "特朗普建议领导人把玻璃席牌带回家", "hot_value": 16869488, "duration": 14460, "top_rank_today": 2, "fetched_at": "2026-12-17T15:50:05"}
+{"source": "toutiao", "rank": 3, "title": "一组“三农”成绩单请查收", "hot_value": 15264144, "duration": 2160, "top_rank_today": 3, "fetched_at": "2026-12-17T15:50:05"}
+{"source": "toutiao", "rank": 4, "title": "特朗普：若美不卖 中国很快能造好芯片", "hot_value": 13811568, "duration": 18720, "top_rank_today": 2, "fetched_at": "2026-12-17T15:50:05"}
+{"source": "toutiao", "rank": 5, "title": "高市献媚意总理日官员神情错愕", "hot_value": 11307956, "duration": 19080, "top_rank_today": 5, "fetched_at": "2026-12-17T15:50:05"}
+{"source": "toutiao", "rank": 6, "title": "莎拉弹劾案举证环节画上句号", "hot_value": 9258171, "duration": 10920, "top_rank_today": 5, "fetched_at": "2026-12-17T15:50:05"}
+{"source": "toutiao", "rank": 7, "title": "村支书自制除雪神器连夜清雪", "hot_value": 7579949, "duration": 4020, "top_rank_today": 7, "fetched_at": "2026-12-17T15:50:05"}
+{"source": "toutiao", "rank": 8, "title": "英伟达价值2亿美元芯片被盗", "hot_value": 6205937, "duration": 960, "top_rank_today": 8, "fetched_at": "2026-12-17T15:50:05"}
+{"source": "toutiao", "rank": 9, "title": "中国海上风电规模技术“双领跑”", "hot_value": 8377139, "duration": 2220, "top_rank_today": 9, "fetched_at": "2026-12-17T15:50:05"}
+{"source": "toutiao", "rank": 10, "title": "美民主党人称将调查库什纳和威特科夫", "hot_value": 5615364, "duration": 120, "top_rank_today": 10, "fetched_at": "2026-12-17T15:50:05"}
+{"source": "baidu", "rank": 1, "title": "特朗普G20散场前突然“送礼”", "hot_value": 7712212, "duration": 20820, "top_rank_today": 1, "fetched_at": "2026-12-17T15:50:07"}
+{"source": "baidu", "rank": 2, "title": "体现在全球治理中的大国担当", "hot_value": 7618296, "duration": 1440, "top_rank_today": 2, "fetched_at": "2026-12-17T15:50:07"}
+{"source": "baidu", "rank": 3, "title": "武汉全市出现暴雪到大暴雪", "hot_value": 7520675, "duration": 11220, "top_rank_today": 3, "fetched_at": "2026-12-17T15:50:07"}
+{"source": "baidu", "rank": 4, "title": "宁静：118斤在娱乐圈还是胖子", "hot_value": 7427784, "duration": 12420, "top_rank_today": 3, "fetched_at": "2026-12-17T15:50:07"}
+{"source": "baidu", "rank": 5, "title": "月嫂晕倒致婴儿重伤 家长：她疯狂减肥", "hot_value": 7330142, "duration": 6060, "top_rank_today": 5, "fetched_at": "2026-12-17T15:50:07"}
+{"source": "baidu", "rank": 6, "title": "汤唯二胎产子后首次公开亮相", "hot_value": 7236734, "duration": 11580, "top_rank_today": 4, "fetched_at": "2026-12-17T15:50:07"}
+{"source": "baidu", "rank": 7, "title": "美参院通过法案：禁售中国车至2042年", "hot_value": 7143203, "duration": 7020, "top_rank_today": 7, "fetched_at": "2026-12-17T15:50:07"}
+{"source": "baidu", "rank": 8, "title": "“十五五”高铁建设重在联网补网强链", "hot_value": 7043374, "duration": 1440, "top_rank_today": 8, "fetched_at": "2026-12-17T15:50:07"}
+{"source": "baidu", "rank": 9, "title": "特朗普：若美不卖 中国很快能造好芯片", "hot_value": 6949275, "duration": 16500, "top_rank_today": 1, "fetched_at": "2026-12-17T15:50:07"}
+{"source": "baidu", "rank": 10, "title": "山西大同一村出现野生豹子系谣言", "hot_value": 6854709, "duration": 17280, "top_rank_today": 10, "fetched_at": "2026-12-17T15:50:07"}
 ```
