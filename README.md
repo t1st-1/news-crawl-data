@@ -1,46 +1,46 @@
 # 热搜数据
 
-更新时间：2026-12-24 15:50:06
+更新时间：2026-12-25 15:50:05
 
 ```jsonl
-{"source": "weibo", "rank": 1, "title": "Anthropic收书85万公斤", "hot_value": 1155111, "duration": 7080, "top_rank_today": 1, "fetched_at": "2026-12-24T15:50:03"}
-{"source": "weibo", "rank": 2, "title": "刘强东父母双手冻红给员工煮饺子", "hot_value": 823814, "duration": 9780, "top_rank_today": 1, "fetched_at": "2026-12-24T15:50:03"}
-{"source": "weibo", "rank": 3, "title": "何以中国长城脊梁", "hot_value": 675066, "duration": 1860, "top_rank_today": 3, "fetched_at": "2026-12-24T15:50:03"}
-{"source": "weibo", "rank": 4, "title": "追觅再获巨额贷款", "hot_value": 493084, "duration": 4260, "top_rank_today": 4, "fetched_at": "2026-12-24T15:50:03"}
-{"source": "weibo", "rank": 5, "title": "东宫 嫁金钗", "hot_value": 399651, "duration": 13080, "top_rank_today": 1, "fetched_at": "2026-12-24T15:50:03"}
-{"source": "weibo", "rank": 6, "title": "许飞卖掉了写给厉娜的歌", "hot_value": 383045, "duration": 4860, "top_rank_today": 6, "fetched_at": "2026-12-24T15:50:03"}
-{"source": "weibo", "rank": 7, "title": "杜兰特回应詹姆斯声明", "hot_value": 349307, "duration": 5580, "top_rank_today": 4, "fetched_at": "2026-12-24T15:50:03"}
-{"source": "weibo", "rank": 8, "title": "山西化工厂爆炸威力非常大", "hot_value": 348519, "duration": 10680, "top_rank_today": 2, "fetched_at": "2026-12-24T15:50:03"}
-{"source": "weibo", "rank": 9, "title": "后会友期下期预告尺度好大", "hot_value": 308522, "duration": 6960, "top_rank_today": 5, "fetched_at": "2026-12-24T15:50:03"}
-{"source": "weibo", "rank": 10, "title": "东契奇与八村塁相撞受伤", "hot_value": 307531, "duration": 7380, "top_rank_today": 7, "fetched_at": "2026-12-24T15:50:03"}
-{"source": "douyin", "rank": 1, "title": "今晚24时油价将下调", "hot_value": 12116347, "duration": 8700, "top_rank_today": 1, "fetched_at": "2026-12-24T15:50:04"}
-{"source": "douyin", "rank": 2, "title": "杜兰特率火箭大胜76人", "hot_value": 11334050, "duration": 14100, "top_rank_today": 1, "fetched_at": "2026-12-24T15:50:04"}
-{"source": "douyin", "rank": 3, "title": "2026年全年粮食收购量达4亿吨", "hot_value": 11058508, "duration": 2280, "top_rank_today": 3, "fetched_at": "2026-12-24T15:50:04"}
-{"source": "douyin", "rank": 4, "title": "俄乌节日停火正式启动", "hot_value": 10806648, "duration": 18900, "top_rank_today": 1, "fetched_at": "2026-12-24T15:50:04"}
-{"source": "douyin", "rank": 5, "title": "我的年度美味结算画面", "hot_value": 10258107, "duration": 19080, "top_rank_today": 4, "fetched_at": "2026-12-24T15:50:04"}
-{"source": "douyin", "rank": 6, "title": "享界G9总有享法在路上", "hot_value": 10236781, "duration": 20580, "top_rank_today": 6, "fetched_at": "2026-12-24T15:50:04"}
-{"source": "douyin", "rank": 7, "title": "利雅得胜利夺得沙超杯冠军", "hot_value": 10215456, "duration": 30480, "top_rank_today": 1, "fetched_at": "2026-12-24T15:50:04"}
-{"source": "douyin", "rank": 8, "title": "我再也不愿见你在27年疲惫", "hot_value": 9098552, "duration": 27300, "top_rank_today": 7, "fetched_at": "2026-12-24T15:50:04"}
-{"source": "douyin", "rank": 9, "title": "定格一张2026绝版照片", "hot_value": 9026664, "duration": 56820, "top_rank_today": 8, "fetched_at": "2026-12-24T15:50:04"}
-{"source": "douyin", "rank": 10, "title": "2026最会用AI的普通人出现了", "hot_value": 8988992, "duration": 53400, "top_rank_today": 9, "fetched_at": "2026-12-24T15:50:04"}
-{"source": "toutiao", "rank": 1, "title": "山西新绛已撤离2000余人", "hot_value": 15769750, "duration": 13620, "top_rank_today": 1, "fetched_at": "2026-12-24T15:50:05"}
-{"source": "toutiao", "rank": 2, "title": "今晚调油价 系年内第8次下降", "hot_value": 14269059, "duration": 2460, "top_rank_today": 2, "fetched_at": "2026-12-24T15:50:05"}
-{"source": "toutiao", "rank": 3, "title": "看中国大工程够硬核也够暖", "hot_value": 12911179, "duration": 1560, "top_rank_today": 3, "fetched_at": "2026-12-24T15:50:05"}
-{"source": "toutiao", "rank": 4, "title": "爆炸化工厂曾求助当地警方培训", "hot_value": 11682518, "duration": 6960, "top_rank_today": 4, "fetched_at": "2026-12-24T15:50:05"}
-{"source": "toutiao", "rank": 5, "title": "美财长宣布中美关系前所未有说明啥", "hot_value": 10570779, "duration": 7860, "top_rank_today": 2, "fetched_at": "2026-12-24T15:50:05"}
-{"source": "toutiao", "rank": 6, "title": "钱永刚谈父亲钱学森：出生脑子就好使", "hot_value": 7831026, "duration": 8760, "top_rank_today": 2, "fetched_at": "2026-12-24T15:50:05"}
-{"source": "toutiao", "rank": 7, "title": "山西爆炸化工厂曾被国务院暗访组点名", "hot_value": 9564836, "duration": 900, "top_rank_today": 7, "fetched_at": "2026-12-24T15:50:05"}
-{"source": "toutiao", "rank": 8, "title": "南宁地标为长津湖纪念日亮屏", "hot_value": 7085805, "duration": 5760, "top_rank_today": 8, "fetched_at": "2026-12-24T15:50:05"}
-{"source": "toutiao", "rank": 9, "title": "联合国首次迎来女性掌舵人", "hot_value": 6411501, "duration": 18780, "top_rank_today": 4, "fetched_at": "2026-12-24T15:50:05"}
-{"source": "toutiao", "rank": 10, "title": "爆炸化工厂周边村民房屋被碎片击穿", "hot_value": 8654622, "duration": 4800, "top_rank_today": 7, "fetched_at": "2026-12-24T15:50:05"}
-{"source": "baidu", "rank": 1, "title": "今晚油价下调", "hot_value": 7711785, "duration": 2520, "top_rank_today": 1, "fetched_at": "2026-12-24T15:50:06"}
-{"source": "baidu", "rank": 2, "title": "中国经济向新而行的“园区”答卷", "hot_value": 7617206, "duration": 1860, "top_rank_today": 2, "fetched_at": "2026-12-24T15:50:06"}
-{"source": "baidu", "rank": 3, "title": "山西化工厂爆炸威力非常大", "hot_value": 7519933, "duration": 9360, "top_rank_today": 3, "fetched_at": "2026-12-24T15:50:06"}
-{"source": "baidu", "rank": 4, "title": "一级演员赵丽颖：乌龙没影响到自己", "hot_value": 7424710, "duration": 5460, "top_rank_today": 4, "fetched_at": "2026-12-24T15:50:06"}
-{"source": "baidu", "rank": 5, "title": "男子偷彩票刮一夜奖金太少主动投案", "hot_value": 7329253, "duration": 6660, "top_rank_today": 5, "fetched_at": "2026-12-24T15:50:06"}
-{"source": "baidu", "rank": 6, "title": "山西爆炸化工厂曾多次查出安全隐患", "hot_value": 7233436, "duration": 6360, "top_rank_today": 5, "fetched_at": "2026-12-24T15:50:06"}
-{"source": "baidu", "rank": 7, "title": "漠河零下41℃", "hot_value": 7143777, "duration": 7560, "top_rank_today": 7, "fetched_at": "2026-12-24T15:50:06"}
-{"source": "baidu", "rank": 8, "title": "买彩票中了1800万 两个月被骗走227万", "hot_value": 7046903, "duration": 16260, "top_rank_today": 3, "fetched_at": "2026-12-24T15:50:06"}
-{"source": "baidu", "rank": 9, "title": "赵丽颖工作室：名字重叠是美好的误会", "hot_value": 6946232, "duration": 5700, "top_rank_today": 8, "fetched_at": "2026-12-24T15:50:06"}
-{"source": "baidu", "rank": 10, "title": "江苏一车辆高架飙车189km/h系谣言", "hot_value": 6856640, "duration": 25140, "top_rank_today": 10, "fetched_at": "2026-12-24T15:50:06"}
+{"source": "weibo", "rank": 1, "title": "后会友期下期才是真结局", "hot_value": 1669221, "duration": 7860, "top_rank_today": 1, "fetched_at": "2026-12-25T15:50:03"}
+{"source": "weibo", "rank": 2, "title": "县城体制内女性为什么难找对象", "hot_value": 910896, "duration": 2820, "top_rank_today": 2, "fetched_at": "2026-12-25T15:50:03"}
+{"source": "weibo", "rank": 3, "title": "三十项举措护航民营经济高质量发展", "hot_value": 715749, "duration": 1080, "top_rank_today": 3, "fetched_at": "2026-12-25T15:50:03"}
+{"source": "weibo", "rank": 4, "title": "马天宇张萌居然没和好", "hot_value": 604432, "duration": 10680, "top_rank_today": 4, "fetched_at": "2026-12-25T15:50:03"}
+{"source": "weibo", "rank": 5, "title": "微博年度报告", "hot_value": 461774, "duration": 2820, "top_rank_today": 4, "fetched_at": "2026-12-25T15:50:03"}
+{"source": "weibo", "rank": 6, "title": "许飞厉娜没和好", "hot_value": 458798, "duration": 12360, "top_rank_today": 4, "fetched_at": "2026-12-25T15:50:03"}
+{"source": "weibo", "rank": 7, "title": "做CT摔落身亡15岁少年患恶性淋巴瘤", "hot_value": 455482, "duration": 7020, "top_rank_today": 5, "fetched_at": "2026-12-25T15:50:03"}
+{"source": "weibo", "rank": 8, "title": "后会友期居然只有纯稚和好了", "hot_value": 450144, "duration": 8280, "top_rank_today": 4, "fetched_at": "2026-12-25T15:50:03"}
+{"source": "weibo", "rank": 9, "title": "1.5cm肺结节2年后确诊肺癌", "hot_value": 446162, "duration": 19500, "top_rank_today": 1, "fetched_at": "2026-12-25T15:50:03"}
+{"source": "weibo", "rank": 10, "title": "AI的发展速度被严重低估了", "hot_value": 444500, "duration": 14700, "top_rank_today": 8, "fetched_at": "2026-12-25T15:50:03"}
+{"source": "douyin", "rank": 1, "title": "全网都在找豆包做年度总结", "hot_value": 12131822, "duration": 13920, "top_rank_today": 1, "fetched_at": "2026-12-25T15:50:04"}
+{"source": "douyin", "rank": 2, "title": "鸣潮二创已经卷到做电影了", "hot_value": 11989013, "duration": 28620, "top_rank_today": 1, "fetched_at": "2026-12-25T15:50:04"}
+{"source": "douyin", "rank": 3, "title": "平陆运河通航百日亮眼成绩单", "hot_value": 11098724, "duration": 1560, "top_rank_today": 3, "fetched_at": "2026-12-25T15:50:04"}
+{"source": "douyin", "rank": 4, "title": "小奶酪甜品节爽吃测评", "hot_value": 10867522, "duration": 28500, "top_rank_today": 1, "fetched_at": "2026-12-25T15:50:04"}
+{"source": "douyin", "rank": 5, "title": "一颗赤子心去看更大的世界", "hot_value": 10309434, "duration": 50520, "top_rank_today": 5, "fetched_at": "2026-12-25T15:50:04"}
+{"source": "douyin", "rank": 6, "title": "北民大学生讲述高速救火经过", "hot_value": 10095063, "duration": 6060, "top_rank_today": 6, "fetched_at": "2026-12-25T15:50:04"}
+{"source": "douyin", "rank": 7, "title": "蒙古国11省遭遇白灾极端天气", "hot_value": 8887657, "duration": 5160, "top_rank_today": 5, "fetched_at": "2026-12-25T15:50:04"}
+{"source": "douyin", "rank": 8, "title": "我的年度美味结算画面", "hot_value": 8757755, "duration": 56820, "top_rank_today": 4, "fetched_at": "2026-12-25T15:50:04"}
+{"source": "douyin", "rank": 9, "title": "临时停火前夕俄乌多线激战", "hot_value": 8524151, "duration": 13320, "top_rank_today": 5, "fetched_at": "2026-12-25T15:50:04"}
+{"source": "douyin", "rank": 10, "title": "用一篇长文回顾我的2026", "hot_value": 7999566, "duration": 4620, "top_rank_today": 10, "fetched_at": "2026-12-25T15:50:04"}
+{"source": "toutiao", "rank": 1, "title": "若美方芯片法案生效 中方必将反制", "hot_value": 7572468, "duration": 1320, "top_rank_today": 1, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "toutiao", "rank": 2, "title": "上海C罗雕像被连夜拆除", "hot_value": 8368872, "duration": 3120, "top_rank_today": 2, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "toutiao", "rank": 3, "title": "多地全力保障冬季果蔬供应", "hot_value": 6851852, "duration": 1320, "top_rank_today": 3, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "toutiao", "rank": 4, "title": "京东2026年终奖公告", "hot_value": 6199812, "duration": 14520, "top_rank_today": 1, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "toutiao", "rank": 5, "title": "马斯克警告日本正在走向衰亡", "hot_value": 5609822, "duration": 11820, "top_rank_today": 2, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "toutiao", "rank": 6, "title": "马天宇张萌居然没和好", "hot_value": 5075977, "duration": 8340, "top_rank_today": 6, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "toutiao", "rank": 7, "title": "张雪调侃想请卖老人880万保险销售", "hot_value": 4592934, "duration": 2040, "top_rank_today": 7, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "toutiao", "rank": 8, "title": "A股距离长牛生态更近一步", "hot_value": 4155858, "duration": 3960, "top_rank_today": 7, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "toutiao", "rank": 9, "title": "美国的出口管制 中国的突破阶梯", "hot_value": 3760376, "duration": 6720, "top_rank_today": 4, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "toutiao", "rank": 10, "title": "双创指数均跌超2% 全市场近百股跌停", "hot_value": 2785755, "duration": 1620, "top_rank_today": 10, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "baidu", "rank": 1, "title": "今年最火小生意两个月赚了上千万", "hot_value": 7712876, "duration": 7320, "top_rank_today": 1, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "baidu", "rank": 2, "title": "一系列重大工程项目迎关键节点", "hot_value": 7616516, "duration": 1200, "top_rank_today": 2, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "baidu", "rank": 3, "title": "骗了700万人的视频 作者被抓了", "hot_value": 7523879, "duration": 6540, "top_rank_today": 3, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "baidu", "rank": 4, "title": "医院通报15岁少年做CT摔落后身亡", "hot_value": 7423876, "duration": 9960, "top_rank_today": 3, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "baidu", "rank": 5, "title": "马斯克：日本正在走向衰亡", "hot_value": 7333466, "duration": 14580, "top_rank_today": 3, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "baidu", "rank": 6, "title": "沈阳保洁大叔被上海冷到 直呼受不了", "hot_value": 7231395, "duration": 13380, "top_rank_today": 6, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "baidu", "rank": 7, "title": "“电子产品之母”爆发 价格大涨", "hot_value": 7136101, "duration": 14220, "top_rank_today": 5, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "baidu", "rank": 8, "title": "许飞厉娜不和好", "hot_value": 7043161, "duration": 11340, "top_rank_today": 4, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "baidu", "rank": 9, "title": "《后会友期》 烂尾", "hot_value": 6949767, "duration": 3720, "top_rank_today": 9, "fetched_at": "2026-12-25T15:50:05"}
+{"source": "baidu", "rank": 10, "title": "“没挣到钱不带对象不准回”系恶搞", "hot_value": 6857967, "duration": 17220, "top_rank_today": 10, "fetched_at": "2026-12-25T15:50:05"}
 ```
