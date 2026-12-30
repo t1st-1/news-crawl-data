@@ -1,46 +1,46 @@
 # 热搜数据
 
-更新时间：2026-12-29 15:50:05
+更新时间：2026-12-30 15:50:06
 
 ```jsonl
-{"source": "weibo", "rank": 1, "title": "鸿茅药酒案当事人谭秦东医生去世", "hot_value": 3745404, "duration": 4380, "top_rank_today": 1, "fetched_at": "2026-12-29T15:50:02"}
-{"source": "weibo", "rank": 2, "title": "2027春晚分会场发布", "hot_value": 1158443, "duration": 1320, "top_rank_today": 2, "fetched_at": "2026-12-29T15:50:02"}
-{"source": "weibo", "rank": 3, "title": "多措并举做实民生保障", "hot_value": 921818, "duration": 3000, "top_rank_today": 3, "fetched_at": "2026-12-29T15:50:02"}
-{"source": "weibo", "rank": 4, "title": "谭秦东因突发心脏骤停去世", "hot_value": 558169, "duration": 2520, "top_rank_today": 4, "fetched_at": "2026-12-29T15:50:02"}
-{"source": "weibo", "rank": 5, "title": "李飞扫脸权限冻结", "hot_value": 442490, "duration": 7620, "top_rank_today": 4, "fetched_at": "2026-12-29T15:50:02"}
-{"source": "weibo", "rank": 6, "title": "谭秦东", "hot_value": 359389, "duration": 2280, "top_rank_today": 5, "fetched_at": "2026-12-29T15:50:02"}
-{"source": "weibo", "rank": 7, "title": "现在就出发", "hot_value": 307154, "duration": 8880, "top_rank_today": 7, "fetched_at": "2026-12-29T15:50:02"}
-{"source": "weibo", "rank": 8, "title": "部分地区结婚发钱对女方年龄限制", "hot_value": 291480, "duration": 8100, "top_rank_today": 5, "fetched_at": "2026-12-29T15:50:02"}
-{"source": "weibo", "rank": 9, "title": "米村拌饭情况说明", "hot_value": 284595, "duration": 12000, "top_rank_today": 2, "fetched_at": "2026-12-29T15:50:02"}
-{"source": "weibo", "rank": 10, "title": "DeepSeek崩了", "hot_value": 262374, "duration": 300, "top_rank_today": 10, "fetched_at": "2026-12-29T15:50:02"}
-{"source": "douyin", "rank": 1, "title": "晒晒我的年度妆容盘点", "hot_value": 12108487, "duration": 57000, "top_rank_today": 1, "fetched_at": "2026-12-29T15:50:03"}
-{"source": "douyin", "rank": 2, "title": "一口烟火味总结这一年", "hot_value": 11968355, "duration": 57000, "top_rank_today": 2, "fetched_at": "2026-12-29T15:50:03"}
-{"source": "douyin", "rank": 3, "title": "回顾2026中国航天高燃瞬间", "hot_value": 11784315, "duration": 3240, "top_rank_today": 3, "fetched_at": "2026-12-29T15:50:03"}
-{"source": "douyin", "rank": 4, "title": "跨年夜跟着烟花环游世界", "hot_value": 11138952, "duration": 55320, "top_rank_today": 1, "fetched_at": "2026-12-29T15:50:03"}
-{"source": "douyin", "rank": 5, "title": "凯尔特人战胜骑士豪取12连胜", "hot_value": 10541281, "duration": 11640, "top_rank_today": 1, "fetched_at": "2026-12-29T15:50:03"}
-{"source": "douyin", "rank": 6, "title": "腾势Z上市", "hot_value": 10528289, "duration": 18000, "top_rank_today": 6, "fetched_at": "2026-12-29T15:50:03"}
-{"source": "douyin", "rank": 7, "title": "47岁大叔把砍柴拍成武侠片", "hot_value": 10515298, "duration": 55500, "top_rank_today": 5, "fetched_at": "2026-12-29T15:50:03"}
-{"source": "douyin", "rank": 8, "title": "董宇辉的跨年仪式感是回到西安", "hot_value": 9273128, "duration": 43380, "top_rank_today": 6, "fetched_at": "2026-12-29T15:50:03"}
-{"source": "douyin", "rank": 9, "title": "晒出你写的年终总结", "hot_value": 9109289, "duration": 49140, "top_rank_today": 7, "fetched_at": "2026-12-29T15:50:03"}
-{"source": "douyin", "rank": 10, "title": "跨年专属美味请趁热签收", "hot_value": 9072746, "duration": 57000, "top_rank_today": 2, "fetched_at": "2026-12-29T15:50:03"}
-{"source": "toutiao", "rank": 1, "title": "北面3398元露肚脐羽绒服遭吐槽", "hot_value": 60703756, "duration": 1680, "top_rank_today": 1, "fetched_at": "2026-12-29T15:50:04"}
-{"source": "toutiao", "rank": 2, "title": "马克龙谴责美空袭古巴遭特朗普嘲讽", "hot_value": 74143736, "duration": 4080, "top_rank_today": 2, "fetched_at": "2026-12-29T15:50:04"}
-{"source": "toutiao", "rank": 3, "title": "这一年那些令人感动的“重逢”", "hot_value": 67088026, "duration": 3300, "top_rank_today": 3, "fetched_at": "2026-12-29T15:50:04"}
-{"source": "toutiao", "rank": 4, "title": "2027年元旦将冷冷冷冷开场", "hot_value": 49700032, "duration": 17820, "top_rank_today": 1, "fetched_at": "2026-12-29T15:50:04"}
-{"source": "toutiao", "rank": 5, "title": "古巴局势走到哪一步了", "hot_value": 54927030, "duration": 2940, "top_rank_today": 1, "fetched_at": "2026-12-29T15:50:04"}
-{"source": "toutiao", "rank": 6, "title": "人民日报评李乃文批一些演员不如AI", "hot_value": 33314928, "duration": 14940, "top_rank_today": 4, "fetched_at": "2026-12-29T15:50:04"}
-{"source": "toutiao", "rank": 7, "title": "王毅再谈台湾问题", "hot_value": 27275956, "duration": 5820, "top_rank_today": 7, "fetched_at": "2026-12-29T15:50:04"}
-{"source": "toutiao", "rank": 8, "title": "鸠山由纪夫为何称高市是美国附庸", "hot_value": 44970449, "duration": 4680, "top_rank_today": 2, "fetched_at": "2026-12-29T15:50:04"}
-{"source": "toutiao", "rank": 9, "title": "脑供血不足的人有哪些表现", "hot_value": 22331664, "duration": 2220, "top_rank_today": 9, "fetched_at": "2026-12-29T15:50:04"}
-{"source": "toutiao", "rank": 10, "title": "特朗普把台湾放进括号里", "hot_value": 20206525, "duration": 28920, "top_rank_today": 1, "fetched_at": "2026-12-29T15:50:04"}
-{"source": "baidu", "rank": 1, "title": "羊年春晚分会场官宣", "hot_value": 7712371, "duration": 180, "top_rank_today": 1, "fetched_at": "2026-12-29T15:50:05"}
-{"source": "baidu", "rank": 2, "title": "今年这些民生政策直达家门口", "hot_value": 7618243, "duration": 2340, "top_rank_today": 2, "fetched_at": "2026-12-29T15:50:05"}
-{"source": "baidu", "rank": 3, "title": "撒谎被中央巡查组拆穿后尴尬地笑了", "hot_value": 7520471, "duration": 7920, "top_rank_today": 3, "fetched_at": "2026-12-29T15:50:05"}
-{"source": "baidu", "rank": 4, "title": "“夏虫不可语冰”让日本网民震惊瘫坐", "hot_value": 7426964, "duration": 12780, "top_rank_today": 2, "fetched_at": "2026-12-29T15:50:05"}
-{"source": "baidu", "rank": 5, "title": "美国对古巴动手后 最尴尬的人出现了", "hot_value": 7333566, "duration": 1140, "top_rank_today": 5, "fetched_at": "2026-12-29T15:50:05"}
-{"source": "baidu", "rank": 6, "title": "被拐25年“千万富翁之子”宣布当爸", "hot_value": 7238977, "duration": 6420, "top_rank_today": 5, "fetched_at": "2026-12-29T15:50:05"}
-{"source": "baidu", "rank": 7, "title": "《现发》节目组疑似内涵金晨", "hot_value": 7142817, "duration": 720, "top_rank_today": 7, "fetched_at": "2026-12-29T15:50:05"}
-{"source": "baidu", "rank": 8, "title": "中方：美方应立即停止对古巴军事行动", "hot_value": 7041907, "duration": 1140, "top_rank_today": 8, "fetched_at": "2026-12-29T15:50:05"}
-{"source": "baidu", "rank": 9, "title": "高清卫星影像直击古巴遇袭前后", "hot_value": 6945546, "duration": 1740, "top_rank_today": 9, "fetched_at": "2026-12-29T15:50:05"}
-{"source": "baidu", "rank": 10, "title": "宁波地铁发生爆炸？官方辟谣", "hot_value": 6852591, "duration": 18420, "top_rank_today": 10, "fetched_at": "2026-12-29T15:50:05"}
+{"source": "weibo", "rank": 1, "title": "多国提醒民众备现金", "hot_value": 1535609, "duration": 12360, "top_rank_today": 1, "fetched_at": "2026-12-30T15:50:02"}
+{"source": "weibo", "rank": 2, "title": "央视跨年阵容官宣", "hot_value": 1402173, "duration": 3180, "top_rank_today": 2, "fetched_at": "2026-12-30T15:50:02"}
+{"source": "weibo", "rank": 3, "title": "china热词照见开放中国", "hot_value": 786611, "duration": 1800, "top_rank_today": 3, "fetched_at": "2026-12-30T15:50:02"}
+{"source": "weibo", "rank": 4, "title": "沈腾贾冰早就提醒金晨祸从口出", "hot_value": 780640, "duration": 12120, "top_rank_today": 4, "fetched_at": "2026-12-30T15:50:02"}
+{"source": "weibo", "rank": 5, "title": "白虎宫百万吞咽功能受损", "hot_value": 759126, "duration": 1980, "top_rank_today": 5, "fetched_at": "2026-12-30T15:50:02"}
+{"source": "weibo", "rank": 6, "title": "李嘉格与男友领证", "hot_value": 752852, "duration": 5760, "top_rank_today": 6, "fetched_at": "2026-12-30T15:50:02"}
+{"source": "weibo", "rank": 7, "title": "纯稚ID被改成陈礼根张庆波", "hot_value": 564271, "duration": 2820, "top_rank_today": 7, "fetched_at": "2026-12-30T15:50:02"}
+{"source": "weibo", "rank": 8, "title": "国补取消后的第一波新机", "hot_value": 445626, "duration": 5520, "top_rank_today": 5, "fetched_at": "2026-12-30T15:50:02"}
+{"source": "weibo", "rank": 9, "title": "中美日韩APP下载量排名变化", "hot_value": 430754, "duration": 20220, "top_rank_today": 1, "fetched_at": "2026-12-30T15:50:02"}
+{"source": "weibo", "rank": 10, "title": "詹姆斯因浓眉拒绝勇士", "hot_value": 426548, "duration": 13380, "top_rank_today": 4, "fetched_at": "2026-12-30T15:50:02"}
+{"source": "douyin", "rank": 1, "title": "追梦结束14年勇士生涯", "hot_value": 11537105, "duration": 21180, "top_rank_today": 1, "fetched_at": "2026-12-30T15:50:04"}
+{"source": "douyin", "rank": 2, "title": "浓眉加盟勇士", "hot_value": 11345589, "duration": 27480, "top_rank_today": 1, "fetched_at": "2026-12-30T15:50:04"}
+{"source": "douyin", "rank": 3, "title": "我国财政金融促内需组合拳来了", "hot_value": 11326535, "duration": 1800, "top_rank_today": 3, "fetched_at": "2026-12-30T15:50:04"}
+{"source": "douyin", "rank": 4, "title": "明年哪些消费能享“国补”", "hot_value": 11255405, "duration": 19200, "top_rank_today": 3, "fetched_at": "2026-12-30T15:50:04"}
+{"source": "douyin", "rank": 5, "title": "小蛋糕才是糕手跨年硬通货", "hot_value": 10517766, "duration": 57000, "top_rank_today": 2, "fetched_at": "2026-12-30T15:50:04"}
+{"source": "douyin", "rank": 6, "title": "逸扉乐园冰雪季", "hot_value": 10507533, "duration": 21720, "top_rank_today": 6, "fetched_at": "2026-12-30T15:50:04"}
+{"source": "douyin", "rank": 7, "title": "吃上懒羊羊同款青草蛋糕", "hot_value": 10497301, "duration": 14580, "top_rank_today": 6, "fetched_at": "2026-12-30T15:50:04"}
+{"source": "douyin", "rank": 8, "title": "古巴驻华大使感谢中方支持", "hot_value": 9338169, "duration": 18480, "top_rank_today": 2, "fetched_at": "2026-12-30T15:50:04"}
+{"source": "douyin", "rank": 9, "title": "湖人主场大胜火箭", "hot_value": 9323768, "duration": 3180, "top_rank_today": 1, "fetched_at": "2026-12-30T15:50:04"}
+{"source": "douyin", "rank": 10, "title": "年末将至请健康请幸福请顺利", "hot_value": 9315161, "duration": 57000, "top_rank_today": 2, "fetched_at": "2026-12-30T15:50:04"}
+{"source": "toutiao", "rank": 1, "title": "人社部明确2027年工资发放要求", "hot_value": 25948010, "duration": 7920, "top_rank_today": 1, "fetched_at": "2026-12-30T15:50:05"}
+{"source": "toutiao", "rank": 2, "title": "多国提醒民众备些现金", "hot_value": 19222759, "duration": 4560, "top_rank_today": 2, "fetched_at": "2026-12-30T15:50:05"}
+{"source": "toutiao", "rank": 3, "title": "数说中国经济新动能", "hot_value": 21244434, "duration": 1740, "top_rank_today": 3, "fetched_at": "2026-12-30T15:50:05"}
+{"source": "toutiao", "rank": 4, "title": "美国与古巴代表安理会上激烈交锋", "hot_value": 17393471, "duration": 17820, "top_rank_today": 1, "fetched_at": "2026-12-30T15:50:05"}
+{"source": "toutiao", "rank": 5, "title": "詹姆斯刷新最年长三双纪录", "hot_value": 6398700, "duration": 8040, "top_rank_today": 3, "fetched_at": "2026-12-30T15:50:05"}
+{"source": "toutiao", "rank": 6, "title": "为什么疗效是中医的根本", "hot_value": 7815390, "duration": 360, "top_rank_today": 6, "fetched_at": "2026-12-30T15:50:05"}
+{"source": "toutiao", "rank": 7, "title": "古巴驻华大使谈美袭击中文说了6个字", "hot_value": 14240570, "duration": 6180, "top_rank_today": 5, "fetched_at": "2026-12-30T15:50:05"}
+{"source": "toutiao", "rank": 8, "title": "华为今年销售收入预计超1万亿", "hot_value": 5789783, "duration": 16740, "top_rank_today": 2, "fetched_at": "2026-12-30T15:50:05"}
+{"source": "toutiao", "rank": 9, "title": "英雄城南昌今年除夕为中国“守岁”", "hot_value": 5238813, "duration": 6480, "top_rank_today": 8, "fetched_at": "2026-12-30T15:50:05"}
+{"source": "toutiao", "rank": 10, "title": "古巴挨炸后敢不敢收回关塔那摩", "hot_value": 11659192, "duration": 4080, "top_rank_today": 10, "fetched_at": "2026-12-30T15:50:05"}
+{"source": "baidu", "rank": 1, "title": "用8元电话套餐怎么成了“低端客户”", "hot_value": 7712575, "duration": 10860, "top_rank_today": 1, "fetched_at": "2026-12-30T15:50:06"}
+{"source": "baidu", "rank": 2, "title": "2026刷屏海外的“China+”", "hot_value": 7617480, "duration": 900, "top_rank_today": 2, "fetched_at": "2026-12-30T15:50:06"}
+{"source": "baidu", "rank": 3, "title": "可能再也没有罚酒三杯了", "hot_value": 7523276, "duration": 11460, "top_rank_today": 3, "fetched_at": "2026-12-30T15:50:06"}
+{"source": "baidu", "rank": 4, "title": "美国打古巴为什么日元先崩了", "hot_value": 7427820, "duration": 10500, "top_rank_today": 3, "fetched_at": "2026-12-30T15:50:06"}
+{"source": "baidu", "rank": 5, "title": "热搜年度报告回望2026", "hot_value": 7331489, "duration": 57000, "top_rank_today": 5, "fetched_at": "2026-12-30T15:50:06"}
+{"source": "baidu", "rank": 6, "title": "2027年员工工资发放时间规定", "hot_value": 7236974, "duration": 4620, "top_rank_today": 6, "fetched_at": "2026-12-30T15:50:06"}
+{"source": "baidu", "rank": 7, "title": "三毛演员孟智超自曝负债四五十万", "hot_value": 7139104, "duration": 9360, "top_rank_today": 6, "fetched_at": "2026-12-30T15:50:06"}
+{"source": "baidu", "rank": 8, "title": "多国提醒民众备些现金", "hot_value": 7046363, "duration": 7080, "top_rank_today": 3, "fetched_at": "2026-12-30T15:50:06"}
+{"source": "baidu", "rank": 9, "title": "李阳街边跪拜环卫工引争议", "hot_value": 6952078, "duration": 6420, "top_rank_today": 9, "fetched_at": "2026-12-30T15:50:06"}
+{"source": "baidu", "rank": 10, "title": "“有人在多个广场传播艾滋”系谣言", "hot_value": 6857352, "duration": 20100, "top_rank_today": 10, "fetched_at": "2026-12-30T15:50:06"}
 ```
