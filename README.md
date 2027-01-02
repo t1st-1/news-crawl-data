@@ -1,46 +1,46 @@
 # 热搜数据
 
-更新时间：2027-01-01 15:50:08
+更新时间：2027-01-02 15:50:06
 
 ```jsonl
-{"source": "weibo", "rank": 1, "title": "2027新年贺词", "hot_value": 1002235, "duration": 57000, "top_rank_today": 1, "fetched_at": "2027-01-01T15:50:03"}
-{"source": "weibo", "rank": 2, "title": "安徽卫视跨年主持人演员观众都是AI", "hot_value": 708551, "duration": 10320, "top_rank_today": 2, "fetched_at": "2027-01-01T15:50:03"}
-{"source": "weibo", "rank": 3, "title": "带着热爱和期许一起奔赴2027年", "hot_value": 600284, "duration": 1680, "top_rank_today": 3, "fetched_at": "2027-01-01T15:50:03"}
-{"source": "weibo", "rank": 4, "title": "现在就出发", "hot_value": 312531, "duration": 7560, "top_rank_today": 4, "fetched_at": "2027-01-01T15:50:03"}
-{"source": "weibo", "rank": 5, "title": "蔡磊连唾液都无法吞咽", "hot_value": 311548, "duration": 9600, "top_rank_today": 5, "fetched_at": "2027-01-01T15:50:03"}
-{"source": "weibo", "rank": 6, "title": "张萌回复马天宇", "hot_value": 310509, "duration": 5640, "top_rank_today": 6, "fetched_at": "2027-01-01T15:50:03"}
-{"source": "weibo", "rank": 7, "title": "手机国补退出多家厂商降价", "hot_value": 309027, "duration": 6060, "top_rank_today": 4, "fetched_at": "2027-01-01T15:50:03"}
-{"source": "weibo", "rank": 8, "title": "白小纯和平精英梦男", "hot_value": 307138, "duration": 2340, "top_rank_today": 7, "fetched_at": "2027-01-01T15:50:03"}
-{"source": "weibo", "rank": 9, "title": "新新三样擦亮中国名片", "hot_value": 306828, "duration": 120, "top_rank_today": 9, "fetched_at": "2027-01-01T15:50:03"}
-{"source": "weibo", "rank": 10, "title": "新年贺词提到了六张网", "hot_value": 304480, "duration": 13740, "top_rank_today": 10, "fetched_at": "2027-01-01T15:50:03"}
-{"source": "douyin", "rank": 1, "title": "查收习近平主席的新年祝福", "hot_value": 11326665, "duration": 57000, "top_rank_today": 1, "fetched_at": "2027-01-01T15:50:04"}
-{"source": "douyin", "rank": 2, "title": "2026硬核成绩单", "hot_value": 11265153, "duration": 23760, "top_rank_today": 2, "fetched_at": "2027-01-01T15:50:04"}
-{"source": "douyin", "rank": 3, "title": "辞旧迎新的最美画卷", "hot_value": 11109163, "duration": 2460, "top_rank_today": 3, "fetched_at": "2027-01-01T15:50:04"}
-{"source": "douyin", "rank": 4, "title": "军人家属证正式启用", "hot_value": 11080546, "duration": 1020, "top_rank_today": 4, "fetched_at": "2027-01-01T15:50:04"}
-{"source": "douyin", "rank": 5, "title": "写给你的新年信", "hot_value": 10423671, "duration": 11040, "top_rank_today": 5, "fetched_at": "2027-01-01T15:50:04"}
-{"source": "douyin", "rank": 6, "title": "2027新年贺词金句", "hot_value": 10416281, "duration": 38880, "top_rank_today": 6, "fetched_at": "2027-01-01T15:50:04"}
-{"source": "douyin", "rank": 7, "title": "2027年的第一条祝福", "hot_value": 9283931, "duration": 29400, "top_rank_today": 2, "fetched_at": "2027-01-01T15:50:04"}
-{"source": "douyin", "rank": 8, "title": "好好生活的你就很了不起", "hot_value": 9274207, "duration": 56880, "top_rank_today": 4, "fetched_at": "2027-01-01T15:50:04"}
-{"source": "douyin", "rank": 9, "title": "我的法庭观察日记", "hot_value": 9267939, "duration": 5880, "top_rank_today": 7, "fetched_at": "2027-01-01T15:50:04"}
-{"source": "douyin", "rank": 10, "title": "常念乡音无改 最是故乡月明", "hot_value": 9265954, "duration": 23700, "top_rank_today": 9, "fetched_at": "2027-01-01T15:50:04"}
-{"source": "toutiao", "rank": 1, "title": "新年贺词金句来了", "hot_value": 10500552, "duration": 57000, "top_rank_today": 1, "fetched_at": "2027-01-01T15:50:06"}
-{"source": "toutiao", "rank": 2, "title": "天安门放飞10000羽和平鸽", "hot_value": 9501293, "duration": 23280, "top_rank_today": 2, "fetched_at": "2027-01-01T15:50:06"}
-{"source": "toutiao", "rank": 3, "title": "平陆运河，新年贺词为何提到这项工程", "hot_value": 8597125, "duration": 1500, "top_rank_today": 3, "fetched_at": "2027-01-01T15:50:06"}
-{"source": "toutiao", "rank": 4, "title": "特朗普跨年夜称和中国关系非常好", "hot_value": 7779000, "duration": 9480, "top_rank_today": 3, "fetched_at": "2027-01-01T15:50:06"}
-{"source": "toutiao", "rank": 5, "title": "四川126岁老人庆生六代同堂", "hot_value": 7038731, "duration": 3480, "top_rank_today": 4, "fetched_at": "2027-01-01T15:50:06"}
-{"source": "toutiao", "rank": 6, "title": "跨年晚会纯AI零真人", "hot_value": 6368907, "duration": 1740, "top_rank_today": 6, "fetched_at": "2027-01-01T15:50:06"}
-{"source": "toutiao", "rank": 7, "title": "胖东来2026年销售额292亿", "hot_value": 5762825, "duration": 6000, "top_rank_today": 4, "fetched_at": "2027-01-01T15:50:06"}
-{"source": "toutiao", "rank": 8, "title": "金正恩希望古巴坚定维护主权", "hot_value": 5214420, "duration": 5400, "top_rank_today": 8, "fetched_at": "2027-01-01T15:50:06"}
-{"source": "toutiao", "rank": 9, "title": "高铁G改T对限高人员有何影响", "hot_value": 4718202, "duration": 3420, "top_rank_today": 4, "fetched_at": "2027-01-01T15:50:06"}
-{"source": "toutiao", "rank": 10, "title": "邓超回应“舞台疯了”", "hot_value": 4269206, "duration": 14820, "top_rank_today": 6, "fetched_at": "2027-01-01T15:50:06"}
-{"source": "baidu", "rank": 1, "title": "安徽卫视跨年主持人演员观众都是AI", "hot_value": 7714052, "duration": 9360, "top_rank_today": 1, "fetched_at": "2027-01-01T15:50:08"}
-{"source": "baidu", "rank": 2, "title": "同心实干、共赴新程、绘就新图景", "hot_value": 7617575, "duration": 1740, "top_rank_today": 2, "fetched_at": "2027-01-01T15:50:08"}
-{"source": "baidu", "rank": 3, "title": "3.5亿台iPhone有危险？研究人员警告", "hot_value": 7520941, "duration": 10920, "top_rank_today": 3, "fetched_at": "2027-01-01T15:50:08"}
-{"source": "baidu", "rank": 4, "title": "江疏影 2027年的第一天是红色的", "hot_value": 7426136, "duration": 10560, "top_rank_today": 4, "fetched_at": "2027-01-01T15:50:08"}
-{"source": "baidu", "rank": 5, "title": "中方：坚决反对美汽车法案 将反制", "hot_value": 7329624, "duration": 12420, "top_rank_today": 4, "fetched_at": "2027-01-01T15:50:08"}
-{"source": "baidu", "rank": 6, "title": "跨年夜游本昌账号突然更新 网友刷屏", "hot_value": 7234068, "duration": 20880, "top_rank_today": 6, "fetched_at": "2027-01-01T15:50:08"}
-{"source": "baidu", "rank": 7, "title": "游客零下20多度穿艾莎裙拍照", "hot_value": 7135752, "duration": 14100, "top_rank_today": 5, "fetched_at": "2027-01-01T15:50:08"}
-{"source": "baidu", "rank": 8, "title": "“把身边人牵紧一点”", "hot_value": 7048984, "duration": 11460, "top_rank_today": 8, "fetched_at": "2027-01-01T15:50:08"}
-{"source": "baidu", "rank": 9, "title": "被橘子海日出治愈了", "hot_value": 6951504, "duration": 10800, "top_rank_today": 9, "fetched_at": "2027-01-01T15:50:08"}
-{"source": "baidu", "rank": 10, "title": "新年启新程 开篇先清朗", "hot_value": 6850891, "duration": 57000, "top_rank_today": 10, "fetched_at": "2027-01-01T15:50:08"}
+{"source": "weibo", "rank": 1, "title": "韩国人在海底捞0元吃番茄锅", "hot_value": 1142723, "duration": 13860, "top_rank_today": 1, "fetched_at": "2027-01-02T15:50:02"}
+{"source": "weibo", "rank": 2, "title": "喜人奇妙夜3四大喜团集结", "hot_value": 809625, "duration": 7200, "top_rank_today": 2, "fetched_at": "2027-01-02T15:50:02"}
+{"source": "weibo", "rank": 3, "title": "元旦消费市场热力全开", "hot_value": 667236, "duration": 2280, "top_rank_today": 3, "fetched_at": "2027-01-02T15:50:02"}
+{"source": "weibo", "rank": 4, "title": "女子未婚生女被村里停发集体分红", "hot_value": 571815, "duration": 4620, "top_rank_today": 4, "fetched_at": "2027-01-02T15:50:02"}
+{"source": "weibo", "rank": 5, "title": "郭富城小女儿说不要再拍我了", "hot_value": 565853, "duration": 9480, "top_rank_today": 4, "fetched_at": "2027-01-02T15:50:02"}
+{"source": "weibo", "rank": 6, "title": "美顺与长生冯永坐牢", "hot_value": 428826, "duration": 2700, "top_rank_today": 6, "fetched_at": "2027-01-02T15:50:02"}
+{"source": "weibo", "rank": 7, "title": "青稚给白小纯撕鞋底的胶", "hot_value": 424173, "duration": 1320, "top_rank_today": 6, "fetched_at": "2027-01-02T15:50:02"}
+{"source": "weibo", "rank": 8, "title": "车主出国后去世机场停车费用上万", "hot_value": 406069, "duration": 11280, "top_rank_today": 6, "fetched_at": "2027-01-02T15:50:02"}
+{"source": "weibo", "rank": 9, "title": "以色列声称伊朗最高领袖已身亡", "hot_value": 401565, "duration": 15780, "top_rank_today": 1, "fetched_at": "2027-01-02T15:50:02"}
+{"source": "weibo", "rank": 10, "title": "冬天给电车充电是个体力活", "hot_value": 365053, "duration": 1980, "top_rank_today": 10, "fetched_at": "2027-01-02T15:50:02"}
+{"source": "douyin", "rank": 1, "title": "伊朗对美以发动第4波打击", "hot_value": 12150574, "duration": 4440, "top_rank_today": 1, "fetched_at": "2027-01-02T15:50:03"}
+{"source": "douyin", "rank": 2, "title": "交换新年旅行愿望清单", "hot_value": 11896742, "duration": 57000, "top_rank_today": 1, "fetched_at": "2027-01-02T15:50:03"}
+{"source": "douyin", "rank": 3, "title": "大冬会火炬传递", "hot_value": 11737677, "duration": 2640, "top_rank_today": 3, "fetched_at": "2027-01-02T15:50:03"}
+{"source": "douyin", "rank": 4, "title": "独行侠战胜火箭", "hot_value": 11426194, "duration": 11460, "top_rank_today": 2, "fetched_at": "2027-01-02T15:50:03"}
+{"source": "douyin", "rank": 5, "title": "2027去迎接应该你的更好的明天", "hot_value": 10544127, "duration": 27120, "top_rank_today": 4, "fetched_at": "2027-01-02T15:50:03"}
+{"source": "douyin", "rank": 6, "title": "美军对伊朗使用“炸弹之母”", "hot_value": 10527041, "duration": 3780, "top_rank_today": 5, "fetched_at": "2027-01-02T15:50:03"}
+{"source": "douyin", "rank": 7, "title": "2027年的第一条祝福", "hot_value": 9285060, "duration": 57000, "top_rank_today": 2, "fetched_at": "2027-01-02T15:50:03"}
+{"source": "douyin", "rank": 8, "title": "2027向好吃的方向发展", "hot_value": 9243171, "duration": 57000, "top_rank_today": 2, "fetched_at": "2027-01-02T15:50:03"}
+{"source": "douyin", "rank": 9, "title": "伊朗称摧毁以色列国防部建筑", "hot_value": 9183478, "duration": 13860, "top_rank_today": 2, "fetched_at": "2027-01-02T15:50:03"}
+{"source": "douyin", "rank": 10, "title": "恭喜你刷到我2027第一条抖音", "hot_value": 9179632, "duration": 55740, "top_rank_today": 4, "fetched_at": "2027-01-02T15:50:03"}
+{"source": "toutiao", "rank": 1, "title": "以色列一地导弹碎片像雨般往下掉", "hot_value": 36181981, "duration": 4680, "top_rank_today": 1, "fetched_at": "2027-01-02T15:50:04"}
+{"source": "toutiao", "rank": 2, "title": "伊朗第一副总统发表声明", "hot_value": 32738810, "duration": 2100, "top_rank_today": 2, "fetched_at": "2027-01-02T15:50:04"}
+{"source": "toutiao", "rank": 3, "title": "各地新年仪式感“溢出屏幕”", "hot_value": 29623300, "duration": 2700, "top_rank_today": 3, "fetched_at": "2027-01-02T15:50:04"}
+{"source": "toutiao", "rank": 4, "title": "伊朗称沉重打击了美以军事力量", "hot_value": 24253507, "duration": 2280, "top_rank_today": 2, "fetched_at": "2027-01-02T15:50:04"}
+{"source": "toutiao", "rank": 5, "title": "王传福向经销商发放近10亿元红包", "hot_value": 14710495, "duration": 4320, "top_rank_today": 2, "fetched_at": "2027-01-02T15:50:04"}
+{"source": "toutiao", "rank": 6, "title": "比特币、多只个股暗盘直线跳水", "hot_value": 8073291, "duration": 2700, "top_rank_today": 5, "fetched_at": "2027-01-02T15:50:04"}
+{"source": "toutiao", "rank": 7, "title": "专家：战火烧回了以色列本土", "hot_value": 19857092, "duration": 3840, "top_rank_today": 7, "fetched_at": "2027-01-02T15:50:04"}
+{"source": "toutiao", "rank": 8, "title": "国足终于不是养老院了", "hot_value": 6609851, "duration": 57000, "top_rank_today": 1, "fetched_at": "2027-01-02T15:50:04"}
+{"source": "toutiao", "rank": 9, "title": "中国大使点明美企图重演洗衣粉事件", "hot_value": 4009077, "duration": 56940, "top_rank_today": 5, "fetched_at": "2027-01-02T15:50:04"}
+{"source": "toutiao", "rank": 10, "title": "伊朗议长称将对敌人实施毁灭性打击", "hot_value": 17967440, "duration": 7380, "top_rank_today": 7, "fetched_at": "2027-01-02T15:50:04"}
+{"source": "baidu", "rank": 1, "title": "韦东奕7年一剑论文差点被AI抢发", "hot_value": 7713081, "duration": 4680, "top_rank_today": 1, "fetched_at": "2027-01-02T15:50:06"}
+{"source": "baidu", "rank": 2, "title": "人间烟火里的温情 千万奋斗者的奉献", "hot_value": 7618888, "duration": 2220, "top_rank_today": 2, "fetched_at": "2027-01-02T15:50:06"}
+{"source": "baidu", "rank": 3, "title": "直击美以重启对伊朗大规模空袭", "hot_value": 7521746, "duration": 7320, "top_rank_today": 3, "fetched_at": "2027-01-02T15:50:06"}
+{"source": "baidu", "rank": 4, "title": "周深演唱会获吉尼斯世界纪录", "hot_value": 7426029, "duration": 6600, "top_rank_today": 4, "fetched_at": "2027-01-02T15:50:06"}
+{"source": "baidu", "rank": 5, "title": "91岁老人谈长寿：身体好是吃出来的", "hot_value": 7331497, "duration": 9660, "top_rank_today": 5, "fetched_at": "2027-01-02T15:50:06"}
+{"source": "baidu", "rank": 6, "title": "伊朗总统称将对侵略者予以有力回击", "hot_value": 7233248, "duration": 3360, "top_rank_today": 6, "fetched_at": "2027-01-02T15:50:06"}
+{"source": "baidu", "rank": 7, "title": "贾玲 如果把我换成马丽呢", "hot_value": 7139718, "duration": 17220, "top_rank_today": 7, "fetched_at": "2027-01-02T15:50:06"}
+{"source": "baidu", "rank": 8, "title": "8200元始祖鸟冲锋衣被炒至1万6", "hot_value": 7042907, "duration": 4200, "top_rank_today": 8, "fetched_at": "2027-01-02T15:50:06"}
+{"source": "baidu", "rank": 9, "title": "《割猪草》作者带学生登上央视跨年晚会", "hot_value": 6944623, "duration": 8700, "top_rank_today": 8, "fetched_at": "2027-01-02T15:50:06"}
+{"source": "baidu", "rank": 10, "title": "新年启新程 开篇先清朗", "hot_value": 6854943, "duration": 56880, "top_rank_today": 10, "fetched_at": "2027-01-02T15:50:06"}
 ```
